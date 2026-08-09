@@ -1,0 +1,1 @@
+NO = "\n#ifdef USE_FOG\n\n\tuniform float fogDensity;\n\tuniform vec3 fogColor;\n\tvarying float oneMinusFogFactor;\n\tvarying vec3 fogColorPremixed;\n\n#endif\n"

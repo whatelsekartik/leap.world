@@ -1,0 +1,1 @@
+tO = "\n#if NUM_CLIPPING_PLANES > 0\n\n\tvClipPosition = - mvPosition;\n\n#endif\n"

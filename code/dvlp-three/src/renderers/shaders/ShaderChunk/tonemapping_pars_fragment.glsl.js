@@ -1,0 +1,1 @@
+QP = "\n\n#ifndef saturate\n#define saturate(a) clamp( a, 0.0, 1.0 )\n#endif\n\nvec3 CustomToneMapping( vec3 color ) { return color; }\n"

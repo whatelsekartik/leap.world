@@ -1,0 +1,1 @@
+vP = "\n#ifdef CLEARCOAT\n\n\tvec3 clearcoatNormal = geometryNormal;\n\n#endif\n"

@@ -1,0 +1,1 @@
+MO = "\n#ifdef USE_FOG\n\n\n\tfloat height = transformed.y;\n\tfloat dist = mvPosition.z * 1.;\n\toneMinusFogFactor = max(0.3, min(1., exp( - fogDensity * fogDensity * dist * dist + (height * height * height * 0.0000001))));\n\n\n\tfogColorPremixed = fogColor * (1.0 - oneMinusFogFactor);\n\n#endif\n"

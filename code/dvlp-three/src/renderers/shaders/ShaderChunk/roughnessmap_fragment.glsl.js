@@ -1,0 +1,1 @@
+DP = "\nfloat roughnessFactor = roughness;\n\n#ifdef USE_ROUGHNESSMAP\n\n\tvec4 texelRoughness = texture2D( roughnessMap, vUv );\n\n\troughnessFactor *= texelRoughness.g;\n\n#endif\n"

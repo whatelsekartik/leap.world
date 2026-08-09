@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Hop.Earth - Play the World!</title>
+    <meta property="og:title" content="Hop.Earth - Play the World!" />
+    <meta property="og:description" content="Hop.Earth - Play the World!" />
+    <meta name="description" content="Hop.Earth - Play the World!">
+    <meta property="og:type" content="game" />
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="HandheldFriendly" content="true" />
+    <link rel="stylesheet" type="text/css" href="assets/main.css">
+    <link rel="stylesheet" type="text/css" href="assets/theme.css">
+    <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
+  </head>
+<body>
+<div class="front-frame" id="front-frame"></div>
+<div id="bottombar"></div>
+    <div id="splash-bg"><div id="splash-bg-image"></div></div>
+    <div id="splash-overlay" class="hide"><img src="assets/images/splash_controls.webp"></div>
+    <div id="spinner" class="hide"><img src="assets/images/spinner.svg"></div>
+    <div id="dem-attributions">
+      <p>Contains Copernicus DEM (COP-DEM-GLO-30), IGN RGE ALTI®, and CNIG LIDAR data © EU/ESA/IGN/CNIG.</p>
+    </div>
+    <div id="street-name"></div>
+    <!--<img id="pointerlock" src="assets/images/pointerlock.webp" onClick="lockPointer()">-->
+    <!--<div class="vignette-filter"></div>-->
+</body>
+<!-- <script src="/assets/scripts/webgl-debug.js" type="module"></script> -->
+<script src="front.js"></script>
+
+<script src="//cdnjs.cloudflare.com/ajax/libs/lodash.js/4.17.21/lodash.min.js" integrity="sha512-WFN04846sdKMIP5LKNphMaWzU7YpMyCU245etK3g/2ARYbPK9Ub18eG+ljU96qKRCWh+quCY7yefSmlkQw1ANQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="//cdnjs.cloudflare.com/ajax/libs/socket.io/4.3.2/socket.io.min.js" async integrity="sha512-N5JbZMETkl+0SZh5l8OA2VxSfF120owfQyy54iAXTJIKuqAn3A9TrNz1ypB55o8aSU5MxaodEgv74wGUvgUynQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+<script src="bundle.js" async></script>
+
+<audio id="background_music" loop>
+  <source src="/assets/audio/ambience.ogg" type="audio/ogg">
+  <source src="/assets/audio/ambience.mp3" type="audio/mp3">
+</audio>
+
+<script>
+  document.addEventListener('click', musicPlay)
+  function musicPlay() {
+    const bgMusicEl = document.getElementById('background_music')
+    bgMusicEl.play()
+    bgMusicEl.volume = 0.22
+    document.removeEventListener('click', musicPlay)
+  }
+</script>
+
+</html>

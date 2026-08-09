@@ -1,0 +1,1 @@
+RP = "\n\nmodelMatrix = modelMatrices4[0];\nmodelViewProjMatrix = modelMatrices4[1];\n\nmodelViewMatrix3 = objectMatrices[ 0 ];\nnormalMatrix = objectMatrices[ 1 ];\n\n\n"

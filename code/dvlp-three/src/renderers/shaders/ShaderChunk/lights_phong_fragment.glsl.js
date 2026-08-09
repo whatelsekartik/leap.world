@@ -1,0 +1,1 @@
+ZO = "\nBlinnPhongMaterial material;\nmaterial.diffuseColor = diffuseColor.rgb;\nmaterial.specularColor = specular;\nmaterial.specularShininess = shininessFactor;\nmaterial.specularStrength = specularStrength;\n"

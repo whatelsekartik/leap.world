@@ -1,0 +1,1 @@
+qE = "uniform vec3 glowColor;\r\nvarying float intensity;\r\nvoid main() {\r\n    vec3 glow = glowColor * intensity;\r\n    gl_FragColor = vec4( glow, 1.0 );\r\n}\r\n"

@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Join yay</title>
+    <style>
+    /* Need to set some styles before bootstrap downloads to avoid white background */
+    body, html {
+        background: transparent;
+        border: 0;
+    }
+</style>
+
+<link href="bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+<style>
+    :root {
+      --cursor-normal: url(cursor.webp), progress;
+      --cursor-pointer: url(cursor-pointer.webp), pointer;
+    }
+
+    *::-webkit-scrollbar {
+        width: 6px;
+    }
+    ::-webkit-scrollbar-track {
+        background: transparent;
+    }
+    ::-webkit-scrollbar-corner {
+        background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+        background-color: rgba(155, 155, 155, 0.5);
+        border-radius: 20px;
+        border: transparent;
+    }
+    body, html {
+        background: transparent;
+        border: 0;
+        cursor: var(--cursor-normal) !important;
+        color: #eee;
+    }
+    a, button {
+        cursor: var(--cursor-pointer) !important;
+    }
+    .container {
+        background: rgba(255, 255, 255, 0.1);
+        overflow: auto;
+        border-radius: 5px;
+    }
+    table.game-list {
+        color: #ccc;
+    }
+    table.game-list tr:nth-child(2n) {
+        background-color: rgba(255, 255, 255, 0.05);
+    }
+    table.game-list tr > td, table.game-list tr > th {
+        border-top: none;
+    }
+    table.game-list tr.server-cat {
+        background: rgba(255,255,255,0.1);
+    }
+    table.game-list tr.server-cat > th {
+        color: #ccc;
+        letter-spacing: 0.8em;
+        font-family: "Impact", "impactreg", "Arial", sans-serif;
+        text-align: center;
+        font-size: 18px;
+    }
+    table tr:first-child td:first-child {
+        border-top-left-radius: 5px;
+    }
+    table tr:first-child td:last-child {
+        border-top-right-radius: 5px;
+    }
+    table tr:last-child td:first-child {
+        border-bottom-left-radius: 5px;
+    }
+    table tr:last-child td:last-child {
+        border-bottom-right-radius: 5px;
+    }
+
+    table.game-list tbody {
+        background: rgba(0, 0, 0, 0.7);
+    }
+    table.game-list tr td.username {
+        text-overflow: ellipsis;
+        overflow: hidden;
+        max-width: 200px;
+    }
+    table.game-list tr td:first-child, table.game-list tr th:first-child {
+        padding-left: 10px;
+    }
+    table.game-list tr td:last-child, table.game-list tr th:last-child {
+        padding-right: 10px;
+    }
+    table.game-list .header-row {
+        border-top: none;
+        border-radius: 0px;
+    }
+    @font-face {
+        font-family: "impactreg";
+        src: url(//fontsforweb.com/public/fonts/7349/impactreg.woff);
+        src: local(" real FontName "), url(//fontsforweb.com/public/fonts/7349/impactreg.woff) format("truetype");
+    }
+    .header-row {
+        /*background-color: #bae802;*/
+        background-color: #96BC00;
+        text-align: center;
+        text-transform: uppercase;
+        font-family: "Impact", "impactreg", "Arial", sans-serif;
+        padding: 0;
+        border-radius: 5px;
+    }
+    .header-row h3 {
+        color: #fff;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        margin: 0;
+        /* clip background for the text */
+        /*-webkit-text-fill-color: transparent;
+        -webkit-background-clip: text;
+
+        background: whatever;*/
+    }
+    .header-row .btn-primary {
+        background-color: #000;
+        border-color: #000;
+        color: #fff;
+    }
+    .header-row .btn-primary:hover {
+        background-color: #333;
+        border-color: #000;
+    }
+    .leader-list > tbody > tr > td {
+        padding: 5px;
+    }
+    .leader-list > thead > tr > th {
+        border-bottom: 1px dotted #555;
+    }
+        .leader-list tbody tr:nth-child(-n+3) > td {
+            padding: 7px 8px;
+        }
+        .leader-list tbody tr:nth-child(-n+3) > td:first-child {
+            background: #fff;
+            padding-right: 8px;
+            font-weight: bold;
+            color: #333;
+            border-bottom: 1px solid #111;
+        }
+        .leader-list tbody tr:nth-child(1) {
+
+        }
+        .leader-list tbody tr:nth-child(1) td {
+            border-radius: 0 !important;
+        }
+        .leader-list tbody tr:nth-child(2) {
+            
+        }
+        .leader-list tbody tr:nth-child(3) {
+            
+
+        }
+        .leader-list tr>td:first-child {
+            width: 22px;
+            text-align: right;
+            padding: 5px 5px 5px 0;
+            padding-left: 0 !important;
+        }
+        span.resets-at {
+            font-size: 11px;
+            font-weight: normal;
+            text-transform: none;
+        }
+    .top-header th {
+        text-align: center;
+        text-transform: uppercase;
+    }
+    
+
+
+    @media screen and (max-width: 750px) {
+      .container {
+        font-size: 12px;
+        padding: 0 !important;
+      }
+    }
+    .form-control {
+        background: #000;
+        color: #eee;
+        border: none;
+        box-shadow: inset 0 1px 1px rgb(0 0 0 / 8%), 0 0 8px rgb(102 175 233 / 25%);
+    }
+    .form-signin-heading {
+        margin-top: 0;
+        padding-top: 20px;
+    }
+
+    .btn-primary {
+        background-color: white;
+        border-color: #999;
+        color: black;
+        box-shadow: 3px 3px 10px rgba(0,0,0,0.5);
+        font-family: "Impact", "impactreg", "Arial", sans-serif;
+    }
+
+    .btn-primary:hover, .btn-primary:active {
+        border-color: #100;
+        background: #911;
+    }
+    .btn-primary.focus, .btn-primary:focus {
+        background: #911;
+    }
+    .btn-primary.active.focus, .btn-primary.active:focus, .btn-primary.active:hover, .btn-primary:active.focus, .btn-primary:active:focus, .btn-primary:active:hover, .open>.dropdown-toggle.btn-primary.focus, .open>.dropdown-toggle.btn-primary:focus, .open>.dropdown-toggle.btn-primary:hover {
+      background: #F11;
+    }
+    a {
+        color: #dadada;
+    }
+    a:hover {
+        color: #fafafa;
+        text-decoration: none;
+    }
+    .back-button {
+        display: block;
+        position: absolute;
+        font-size: 40px;
+        font-family: Impact;
+        color: #fff;
+        left: 10px;
+        top: 6px;
+    }
+    .back-button:hover {
+        color: #300;
+        text-decoration: none;
+    }
+</style>
+<script>
+window.addEventListener('message', (event) => {
+    const task = event.data.task
+    if (task === 'kill_window') {
+        var url = (window.location != window.parent.location)
+            ? document.referrer
+            : document.location.href;
+
+        window.stop()
+        window.parent.postMessage({
+            action: 'remove'
+        }, url);
+    }
+})
+</script>
+
+</head>
+<body>
+    <div class="container">
+        <div class="header-row" style="margin-bottom: 10px;">
+            <h3>Joining...</h3>
+        </div>
+        <p style="font-size: 20px; line-height: 2em; margin-bottom: 20px; text-align: center;">Teleporting...</b></p>
+    </div>
+    <script>
+    var config = {"domainWhitelist":["http://localhost","http://104.155.61.139:8000","http://104.155.61.139:7666","http://104.155.61.139:9999","http://bad.city"]};
+    </script>
+    <script src="Auth.js"></script>
+    <script src="app.js"></script>
+    <script>
+    // var isWindow = !!window.opener;
+    // var target = isWindow ? window.opener : window.parent;
+
+    // target.postMessage({
+    //     action: 'join_server',
+    //     url: 'http://nbg.bad.city:8003',
+    //     hash: 'SDBYX',
+    //     route: ''
+    // }, window.location.hostname);
+
+    // if (isWindow) {
+    //     setTimeout(function () {
+    //         window.close();    
+    //     }, 5000);
+    // }
+    </script>
+</body>
+</html>

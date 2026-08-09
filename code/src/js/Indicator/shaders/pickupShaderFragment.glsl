@@ -1,0 +1,1 @@
+NS = "#define MATH_TAU 6.283185307179586\r\n\r\nvarying vec2 vUv;\r\nvarying float a;\r\n\r\nuniform vec3 uColor;\r\n\r\nvoid main() {\r\n    gl_FragColor = vec4(uColor.rgb, a);\r\n\r\n}\r\n"

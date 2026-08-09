@@ -1,0 +1,1 @@
+nO = "\nvec3 objectNormal = normal;\n\n#ifdef USE_TANGENT\n\n\tvec3 objectTangent = tangent;\n\n#endif\n"

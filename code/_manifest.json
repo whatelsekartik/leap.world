@@ -1,0 +1,4625 @@
+[
+  {
+    "file": "src/js/EventTypes.js",
+    "writtenTo": "src\\js\\EventTypes.js",
+    "exportVars": [
+      "Za"
+    ],
+    "initVar": "ie",
+    "params": []
+  },
+  {
+    "file": "src/js/EventEmitter.js",
+    "writtenTo": "src\\js\\EventEmitter.js",
+    "exportVars": [
+      "uN",
+      "Ra"
+    ],
+    "initVar": "Mc",
+    "params": []
+  },
+  {
+    "file": "src/js/Cache.js",
+    "writtenTo": "src\\js\\Cache.js",
+    "exportVars": [
+      "vN",
+      "Ka"
+    ],
+    "initVar": "Ac",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/polyfills.js",
+    "writtenTo": "..\\dvlp-three\\src\\polyfills.js",
+    "exportVars": [],
+    "initVar": "W3",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/constants.js",
+    "writtenTo": "..\\dvlp-three\\src\\constants.js",
+    "exportVars": [
+      "wN",
+      "Tg",
+      "yg",
+      "vH",
+      "mz",
+      "xH",
+      "$y",
+      "iH",
+      "jq",
+      "Pe",
+      "te",
+      "Ud",
+      "xN",
+      "em",
+      "uj",
+      "mg",
+      "It",
+      "Kt",
+      "uH",
+      "Ln",
+      "yN",
+      "zN",
+      "AN",
+      "BN",
+      "CN",
+      "DN",
+      "EN",
+      "FN",
+      "Cy",
+      "Dy",
+      "GN",
+      "HN",
+      "IN",
+      "JN",
+      "KN",
+      "Mt",
+      "Nt",
+      "Ot",
+      "Mn",
+      "Pt",
+      "Qt",
+      "Rt",
+      "St",
+      "Zp",
+      "Wn",
+      "jH",
+      "Xn",
+      "aH",
+      "bH",
+      "cH",
+      "dH",
+      "Xy",
+      "Wo",
+      "fq",
+      "kq",
+      "az",
+      "Et",
+      "bz",
+      "dq",
+      "Dt",
+      "Me",
+      "Jf",
+      "Zn",
+      "Ee",
+      "im",
+      "qq",
+      "Zd",
+      "rq",
+      "Xl",
+      "ot",
+      "SH",
+      "uz",
+      "Un",
+      "TH",
+      "Yn",
+      "lg",
+      "jm",
+      "PH",
+      "QH",
+      "RH",
+      "Vn",
+      "UH",
+      "xj",
+      "Ef",
+      "VH",
+      "WH",
+      "Dk",
+      "Tn",
+      "mq",
+      "vz",
+      "wz",
+      "XH",
+      "YH",
+      "xz",
+      "zz",
+      "Tt",
+      "Az",
+      "Ut",
+      "Bz",
+      "Cz",
+      "Dz",
+      "Ez",
+      "ZH",
+      "Fz",
+      "Gz",
+      "Hz",
+      "$H",
+      "aI",
+      "bI",
+      "cI",
+      "dI",
+      "eI",
+      "fI",
+      "gI",
+      "hI",
+      "iI",
+      "jI",
+      "kI",
+      "lI",
+      "AI",
+      "mI",
+      "nI",
+      "oI",
+      "pI",
+      "qI",
+      "rI",
+      "sI",
+      "tI",
+      "uI",
+      "vI",
+      "wI",
+      "xI",
+      "yI",
+      "zI",
+      "LN",
+      "iJ",
+      "MN",
+      "Xo",
+      "Vm",
+      "nw",
+      "vm",
+      "Wm",
+      "Lr",
+      "$z",
+      "xC",
+      "NN",
+      "yC",
+      "Mr",
+      "Yl",
+      "SG",
+      "XG",
+      "TG",
+      "YG",
+      "UG",
+      "VG",
+      "WG",
+      "ez",
+      "fz",
+      "Ek",
+      "lH",
+      "wG",
+      "Yp",
+      "wy",
+      "yy",
+      "pt",
+      "zG",
+      "yG",
+      "IH",
+      "KH",
+      "LH",
+      "At",
+      "NH",
+      "OH",
+      "MH",
+      "JH",
+      "qt",
+      "zC"
+    ],
+    "initVar": "Zc",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/core/EventDispatcher.js",
+    "writtenTo": "..\\dvlp-three\\src\\core\\EventDispatcher.js",
+    "exportVars": [],
+    "initVar": "bk",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/math/MathUtils.js",
+    "writtenTo": "..\\dvlp-three\\src\\math\\MathUtils.js",
+    "exportVars": [
+      "Ne",
+      "Tc",
+      "sy",
+      "qG"
+    ],
+    "initVar": "we",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/math/Vector2.js",
+    "writtenTo": "..\\dvlp-three\\src\\math\\Vector2.js",
+    "exportVars": [],
+    "initVar": "Gd",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/math/Matrix3.js",
+    "writtenTo": "..\\dvlp-three\\src\\math\\Matrix3.js",
+    "exportVars": [],
+    "initVar": "Qf",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/extras/ImageUtils.js",
+    "writtenTo": "..\\dvlp-three\\src\\extras\\ImageUtils.js",
+    "exportVars": [
+      "Yo",
+      "AC"
+    ],
+    "initVar": "ON",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/textures/Texture.js",
+    "writtenTo": "..\\dvlp-three\\src\\textures\\Texture.js",
+    "exportVars": [
+      "sG"
+    ],
+    "initVar": "cg",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/math/Vector4.js",
+    "writtenTo": "..\\dvlp-three\\src\\math\\Vector4.js",
+    "exportVars": [],
+    "initVar": "Gh",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/WebGLRenderTarget.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\WebGLRenderTarget.js",
+    "exportVars": [],
+    "initVar": "ow",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/textures/DataArrayTexture.js",
+    "writtenTo": "..\\dvlp-three\\src\\textures\\DataArrayTexture.js",
+    "exportVars": [
+      "No"
+    ],
+    "initVar": "BC",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/WebGLArrayRenderTarget.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\WebGLArrayRenderTarget.js",
+    "exportVars": [],
+    "initVar": "X3",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/math/Vector3.js",
+    "writtenTo": "..\\dvlp-three\\src\\math\\Vector3.js",
+    "exportVars": [
+      "pw",
+      "qw"
+    ],
+    "initVar": "Oc",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/math/Matrix4.js",
+    "writtenTo": "..\\dvlp-three\\src\\math\\Matrix4.js",
+    "exportVars": [
+      "Xm",
+      "vf",
+      "Rf",
+      "ck",
+      "oe"
+    ],
+    "initVar": "Se",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/math/Euler.js",
+    "writtenTo": "..\\dvlp-three\\src\\math\\Euler.js",
+    "exportVars": [
+      "CC",
+      "DC"
+    ],
+    "initVar": "rw",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/math/Quaternion.js",
+    "writtenTo": "..\\dvlp-three\\src\\math\\Quaternion.js",
+    "exportVars": [
+      "Nr",
+      "Or",
+      "aj",
+      "bj",
+      "sw",
+      "EC"
+    ],
+    "initVar": "$i",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/math/Vector3Versioned.js",
+    "writtenTo": "..\\dvlp-three\\src\\math\\Vector3Versioned.js",
+    "exportVars": [],
+    "initVar": "PN",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/core/Layers.js",
+    "writtenTo": "..\\dvlp-three\\src\\core\\Layers.js",
+    "exportVars": [],
+    "initVar": "FC",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/core/Object3D.js",
+    "writtenTo": "..\\dvlp-three\\src\\core\\Object3D.js",
+    "exportVars": [
+      "uG",
+      "GC",
+      "Ym",
+      "Ag",
+      "Pr",
+      "Zo",
+      "QN",
+      "RN",
+      "HC",
+      "IC",
+      "JC"
+    ],
+    "initVar": "je",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/scenes/Scene.js",
+    "writtenTo": "..\\dvlp-three\\src\\scenes\\Scene.js",
+    "exportVars": [],
+    "initVar": "KC",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/math/Box3.js",
+    "writtenTo": "..\\dvlp-three\\src\\math\\Box3.js",
+    "exportVars": [
+      "tw",
+      "cj",
+      "$o",
+      "uw",
+      "Zm",
+      "$m",
+      "an",
+      "dk",
+      "ek",
+      "ml",
+      "ap",
+      "Qr",
+      "Rr",
+      "Ck"
+    ],
+    "initVar": "nl",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/math/Sphere.js",
+    "writtenTo": "..\\dvlp-three\\src\\math\\Sphere.js",
+    "exportVars": [
+      "SN"
+    ],
+    "initVar": "yi",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/math/Ray.js",
+    "writtenTo": "..\\dvlp-three\\src\\math\\Ray.js",
+    "exportVars": [
+      "fk",
+      "vw",
+      "Sr",
+      "Tr"
+    ],
+    "initVar": "Ur",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/math/Plane.js",
+    "writtenTo": "..\\dvlp-three\\src\\math\\Plane.js",
+    "exportVars": [
+      "ww",
+      "TN",
+      "UN"
+    ],
+    "initVar": "xw",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/math/Triangle.js",
+    "writtenTo": "..\\dvlp-three\\src\\math\\Triangle.js",
+    "exportVars": [
+      "Vh",
+      "dj",
+      "yw",
+      "ej",
+      "bn",
+      "cn",
+      "LC",
+      "Aw",
+      "Bw",
+      "Cw"
+    ],
+    "initVar": "MC",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/utils.js",
+    "writtenTo": "..\\dvlp-three\\src\\utils.js",
+    "exportVars": [
+      "vy",
+      "Xp"
+    ],
+    "initVar": "Dw",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/math/ColorManagement.js",
+    "writtenTo": "..\\dvlp-three\\src\\math\\ColorManagement.js",
+    "exportVars": [
+      "zy",
+      "Ay",
+      "NC"
+    ],
+    "initVar": "VN",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/math/Color.js",
+    "writtenTo": "..\\dvlp-three\\src\\math\\Color.js",
+    "exportVars": [
+      "WN",
+      "Vg",
+      "Vr",
+      "Wr"
+    ],
+    "initVar": "Rd",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/core/Face3.js",
+    "writtenTo": "..\\dvlp-three\\src\\core\\Face3.js",
+    "exportVars": [],
+    "initVar": "Ew",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/materials/Material.js",
+    "writtenTo": "..\\dvlp-three\\src\\materials\\Material.js",
+    "exportVars": [
+      "xG"
+    ],
+    "initVar": "Bg",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/materials/MeshBasicMaterial.js",
+    "writtenTo": "..\\dvlp-three\\src\\materials\\MeshBasicMaterial.js",
+    "exportVars": [],
+    "initVar": "fj",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/core/BufferAttribute.js",
+    "writtenTo": "..\\dvlp-three\\src\\core\\BufferAttribute.js",
+    "exportVars": [
+      "Cg",
+      "Dg",
+      "Nm"
+    ],
+    "initVar": "wd",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/core/DirectGeometry.js",
+    "writtenTo": "..\\dvlp-three\\src\\core\\DirectGeometry.js",
+    "exportVars": [],
+    "initVar": "Y3",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/core/BufferGeometry.js",
+    "writtenTo": "..\\dvlp-three\\src\\core\\BufferGeometry.js",
+    "exportVars": [
+      "dn",
+      "Fw",
+      "BG",
+      "OC",
+      "zi",
+      "Gw",
+      "en",
+      "Wg",
+      "bp",
+      "Bf"
+    ],
+    "initVar": "Hd",
+    "params": []
+  },
+  {
+    "file": "src/js/Rayfaster.js",
+    "writtenTo": "src\\js\\Rayfaster.js",
+    "exportVars": [
+      "On",
+      "Qn",
+      "Pn",
+      "rt",
+      "tt",
+      "ut"
+    ],
+    "initVar": "PC",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/objects/Mesh.js",
+    "writtenTo": "..\\dvlp-three\\src\\objects\\Mesh.js",
+    "exportVars": [
+      "gj",
+      "cp",
+      "QC",
+      "RC",
+      "SC",
+      "TC",
+      "Xr"
+    ],
+    "initVar": "Eg",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/core/Geometry.js",
+    "writtenTo": "..\\dvlp-three\\src\\core\\Geometry.js",
+    "exportVars": [
+      "DG",
+      "Ai",
+      "Hw",
+      "Yr"
+    ],
+    "initVar": "wf",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/geometries/BoxGeometry.js",
+    "writtenTo": "..\\dvlp-three\\src\\geometries\\BoxGeometry.js",
+    "exportVars": [
+      "Zr",
+      "Kf"
+    ],
+    "initVar": "Iw",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/UniformsUtils.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\UniformsUtils.js",
+    "exportVars": [
+      "Ft"
+    ],
+    "initVar": "dp",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/default_vertex.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\default_vertex.glsl.js",
+    "exportVars": [
+      "EG"
+    ],
+    "initVar": "Z3",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/default_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\default_fragment.glsl.js",
+    "exportVars": [
+      "FG"
+    ],
+    "initVar": "$3",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/materials/ShaderMaterial.js",
+    "writtenTo": "..\\dvlp-three\\src\\materials\\ShaderMaterial.js",
+    "exportVars": [],
+    "initVar": "$r",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/cameras/Camera.js",
+    "writtenTo": "..\\dvlp-three\\src\\cameras\\Camera.js",
+    "exportVars": [],
+    "initVar": "Jw",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/cameras/PerspectiveCamera.js",
+    "writtenTo": "..\\dvlp-three\\src\\cameras\\PerspectiveCamera.js",
+    "exportVars": [],
+    "initVar": "ol",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/cameras/CubeCamera.js",
+    "writtenTo": "..\\dvlp-three\\src\\cameras\\CubeCamera.js",
+    "exportVars": [
+      "$l",
+      "am"
+    ],
+    "initVar": "XN",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/WebGLCubeRenderTarget.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\WebGLCubeRenderTarget.js",
+    "exportVars": [],
+    "initVar": "a4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/glEnum.js",
+    "writtenTo": "..\\dvlp-three\\src\\glEnum.js",
+    "exportVars": [
+      "CH",
+      "Jz",
+      "wH",
+      "Ht",
+      "lz",
+      "CI",
+      "Aj",
+      "kz",
+      "DI",
+      "oz",
+      "qz",
+      "YN",
+      "ZN",
+      "EH",
+      "rz",
+      "yH",
+      "zH",
+      "iz",
+      "$N",
+      "aO",
+      "FH",
+      "GH",
+      "pz",
+      "DH",
+      "FI",
+      "Kz",
+      "bO",
+      "cO",
+      "gz",
+      "BH",
+      "HH",
+      "Fk",
+      "dO",
+      "eO",
+      "fm",
+      "Jt",
+      "Bj",
+      "nq",
+      "hm",
+      "sz",
+      "oq",
+      "fO",
+      "Lt",
+      "EI",
+      "gm",
+      "nz",
+      "tz",
+      "tH",
+      "sH",
+      "rH",
+      "qH",
+      "GI",
+      "hz",
+      "Gk"
+    ],
+    "initVar": "gO",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/textures/DataTexture.js",
+    "writtenTo": "..\\dvlp-three\\src\\textures\\DataTexture.js",
+    "exportVars": [],
+    "initVar": "as",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/math/Frustum.js",
+    "writtenTo": "..\\dvlp-three\\src\\math\\Frustum.js",
+    "exportVars": [
+      "fn",
+      "Xg",
+      "bs"
+    ],
+    "initVar": "cs",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/UniformsLib.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\UniformsLib.js",
+    "exportVars": [
+      "UC",
+      "zc"
+    ],
+    "initVar": "ds",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/webgl/WebGLAttributes.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\webgl\\WebGLAttributes.js",
+    "exportVars": [],
+    "initVar": "b4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/geometries/PlaneGeometry.js",
+    "writtenTo": "..\\dvlp-three\\src\\geometries\\PlaneGeometry.js",
+    "exportVars": [],
+    "initVar": "VC",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/alphamap_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\alphamap_fragment.glsl.js",
+    "exportVars": [
+      "hO"
+    ],
+    "initVar": "c4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/alphamap_pars_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\alphamap_pars_fragment.glsl.js",
+    "exportVars": [
+      "iO"
+    ],
+    "initVar": "d4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/alphatest_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\alphatest_fragment.glsl.js",
+    "exportVars": [
+      "jO"
+    ],
+    "initVar": "e4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/aomap_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\aomap_fragment.glsl.js",
+    "exportVars": [
+      "kO"
+    ],
+    "initVar": "g4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/aomap_pars_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\aomap_pars_fragment.glsl.js",
+    "exportVars": [
+      "lO"
+    ],
+    "initVar": "h4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/begin_vertex.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\begin_vertex.glsl.js",
+    "exportVars": [
+      "mO"
+    ],
+    "initVar": "i4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/beginnormal_vertex.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\beginnormal_vertex.glsl.js",
+    "exportVars": [
+      "nO"
+    ],
+    "initVar": "j4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/bsdfs.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\bsdfs.glsl.js",
+    "exportVars": [
+      "oO"
+    ],
+    "initVar": "k4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/bumpmap_pars_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\bumpmap_pars_fragment.glsl.js",
+    "exportVars": [
+      "pO"
+    ],
+    "initVar": "l4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/clipping_planes_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\clipping_planes_fragment.glsl.js",
+    "exportVars": [
+      "qO"
+    ],
+    "initVar": "o4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/clipping_planes_pars_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\clipping_planes_pars_fragment.glsl.js",
+    "exportVars": [
+      "rO"
+    ],
+    "initVar": "p4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/clipping_planes_pars_vertex.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\clipping_planes_pars_vertex.glsl.js",
+    "exportVars": [
+      "sO"
+    ],
+    "initVar": "q4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/clipping_planes_vertex.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\clipping_planes_vertex.glsl.js",
+    "exportVars": [
+      "tO"
+    ],
+    "initVar": "r4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/color_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\color_fragment.glsl.js",
+    "exportVars": [
+      "uO"
+    ],
+    "initVar": "s4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/color_pars_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\color_pars_fragment.glsl.js",
+    "exportVars": [
+      "vO"
+    ],
+    "initVar": "t4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/color_pars_vertex.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\color_pars_vertex.glsl.js",
+    "exportVars": [
+      "wO"
+    ],
+    "initVar": "u4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/color_vertex.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\color_vertex.glsl.js",
+    "exportVars": [
+      "xO"
+    ],
+    "initVar": "w4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/common.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\common.glsl.js",
+    "exportVars": [
+      "yO"
+    ],
+    "initVar": "x4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/cube_uv_reflection_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\cube_uv_reflection_fragment.glsl.js",
+    "exportVars": [
+      "zO"
+    ],
+    "initVar": "y4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/defaultnormal_vertex.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\defaultnormal_vertex.glsl.js",
+    "exportVars": [
+      "AO"
+    ],
+    "initVar": "z4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/displacementmap_pars_vertex.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\displacementmap_pars_vertex.glsl.js",
+    "exportVars": [
+      "BO"
+    ],
+    "initVar": "A4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/displacementmap_vertex.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\displacementmap_vertex.glsl.js",
+    "exportVars": [
+      "CO"
+    ],
+    "initVar": "B4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/emissivemap_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\emissivemap_fragment.glsl.js",
+    "exportVars": [
+      "DO"
+    ],
+    "initVar": "C4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/emissivemap_pars_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\emissivemap_pars_fragment.glsl.js",
+    "exportVars": [
+      "EO"
+    ],
+    "initVar": "D4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/encodings_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\encodings_fragment.glsl.js",
+    "exportVars": [
+      "FO"
+    ],
+    "initVar": "E4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/encodings_pars_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\encodings_pars_fragment.glsl.js",
+    "exportVars": [
+      "GO"
+    ],
+    "initVar": "F4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/envmap_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\envmap_fragment.glsl.js",
+    "exportVars": [
+      "HO"
+    ],
+    "initVar": "G4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/envmap_common_pars_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\envmap_common_pars_fragment.glsl.js",
+    "exportVars": [
+      "IO"
+    ],
+    "initVar": "H4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/envmap_pars_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\envmap_pars_fragment.glsl.js",
+    "exportVars": [
+      "JO"
+    ],
+    "initVar": "I4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/envmap_pars_vertex.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\envmap_pars_vertex.glsl.js",
+    "exportVars": [
+      "KO"
+    ],
+    "initVar": "J4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/envmap_vertex.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\envmap_vertex.glsl.js",
+    "exportVars": [
+      "LO"
+    ],
+    "initVar": "K4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/fog_vertex.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\fog_vertex.glsl.js",
+    "exportVars": [
+      "MO"
+    ],
+    "initVar": "L4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/fog_pars_vertex.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\fog_pars_vertex.glsl.js",
+    "exportVars": [
+      "NO"
+    ],
+    "initVar": "M4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/fog_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\fog_fragment.glsl.js",
+    "exportVars": [
+      "OO"
+    ],
+    "initVar": "N4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/fog_pars_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\fog_pars_fragment.glsl.js",
+    "exportVars": [
+      "PO"
+    ],
+    "initVar": "O4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/gradientmap_pars_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\gradientmap_pars_fragment.glsl.js",
+    "exportVars": [
+      "QO"
+    ],
+    "initVar": "P4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/lightmap_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\lightmap_fragment.glsl.js",
+    "exportVars": [
+      "RO"
+    ],
+    "initVar": "Q4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/lightmap_pars_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\lightmap_pars_fragment.glsl.js",
+    "exportVars": [
+      "SO"
+    ],
+    "initVar": "R4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/lights_lambert_vertex.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\lights_lambert_vertex.glsl.js",
+    "exportVars": [
+      "TO"
+    ],
+    "initVar": "S4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/lights_phong_vertex.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\lights_phong_vertex.glsl.js",
+    "exportVars": [
+      "UO"
+    ],
+    "initVar": "T4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/lights_pars_begin.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\lights_pars_begin.glsl.js",
+    "exportVars": [
+      "VO"
+    ],
+    "initVar": "U4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/envmap_physical_pars_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\envmap_physical_pars_fragment.glsl.js",
+    "exportVars": [
+      "WO"
+    ],
+    "initVar": "V4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/lights_toon_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\lights_toon_fragment.glsl.js",
+    "exportVars": [
+      "XO"
+    ],
+    "initVar": "W4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/lights_toon_pars_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\lights_toon_pars_fragment.glsl.js",
+    "exportVars": [
+      "YO"
+    ],
+    "initVar": "X4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/lights_phong_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\lights_phong_fragment.glsl.js",
+    "exportVars": [
+      "ZO"
+    ],
+    "initVar": "Y4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/lights_phong_pars_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\lights_phong_pars_fragment.glsl.js",
+    "exportVars": [
+      "$O"
+    ],
+    "initVar": "Z4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/lights_physical_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\lights_physical_fragment.glsl.js",
+    "exportVars": [
+      "aP"
+    ],
+    "initVar": "$4",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/lights_physical_pars_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\lights_physical_pars_fragment.glsl.js",
+    "exportVars": [
+      "bP"
+    ],
+    "initVar": "a5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/lights_fragment_begin.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\lights_fragment_begin.glsl.js",
+    "exportVars": [
+      "cP"
+    ],
+    "initVar": "b5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/lights_fragment_maps.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\lights_fragment_maps.glsl.js",
+    "exportVars": [
+      "dP"
+    ],
+    "initVar": "c5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/lights_fragment_end.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\lights_fragment_end.glsl.js",
+    "exportVars": [
+      "eP"
+    ],
+    "initVar": "d5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/logdepthbuf_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\logdepthbuf_fragment.glsl.js",
+    "exportVars": [
+      "fP"
+    ],
+    "initVar": "e5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/logdepthbuf_pars_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\logdepthbuf_pars_fragment.glsl.js",
+    "exportVars": [
+      "gP"
+    ],
+    "initVar": "f5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/logdepthbuf_pars_vertex.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\logdepthbuf_pars_vertex.glsl.js",
+    "exportVars": [
+      "hP"
+    ],
+    "initVar": "g5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/logdepthbuf_vertex.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\logdepthbuf_vertex.glsl.js",
+    "exportVars": [
+      "iP"
+    ],
+    "initVar": "h5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/map_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\map_fragment.glsl.js",
+    "exportVars": [
+      "jP"
+    ],
+    "initVar": "i5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/map_pars_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\map_pars_fragment.glsl.js",
+    "exportVars": [
+      "kP"
+    ],
+    "initVar": "j5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/map_particle_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\map_particle_fragment.glsl.js",
+    "exportVars": [
+      "lP"
+    ],
+    "initVar": "k5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/map_particle_pars_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\map_particle_pars_fragment.glsl.js",
+    "exportVars": [
+      "mP"
+    ],
+    "initVar": "l5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/metalnessmap_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\metalnessmap_fragment.glsl.js",
+    "exportVars": [
+      "nP"
+    ],
+    "initVar": "m5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/metalnessmap_pars_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\metalnessmap_pars_fragment.glsl.js",
+    "exportVars": [
+      "oP"
+    ],
+    "initVar": "n5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/morphnormal_vertex.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\morphnormal_vertex.glsl.js",
+    "exportVars": [
+      "pP"
+    ],
+    "initVar": "o5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/morphtarget_pars_vertex.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\morphtarget_pars_vertex.glsl.js",
+    "exportVars": [
+      "qP"
+    ],
+    "initVar": "p5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/morphtarget_vertex.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\morphtarget_vertex.glsl.js",
+    "exportVars": [
+      "rP"
+    ],
+    "initVar": "q5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/normal_fragment_begin.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\normal_fragment_begin.glsl.js",
+    "exportVars": [
+      "sP"
+    ],
+    "initVar": "r5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/normal_fragment_maps.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\normal_fragment_maps.glsl.js",
+    "exportVars": [
+      "tP"
+    ],
+    "initVar": "s5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/normalmap_pars_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\normalmap_pars_fragment.glsl.js",
+    "exportVars": [
+      "uP"
+    ],
+    "initVar": "t5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/clearcoat_normal_fragment_begin.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\clearcoat_normal_fragment_begin.glsl.js",
+    "exportVars": [
+      "vP"
+    ],
+    "initVar": "u5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/clearcoat_normal_fragment_maps.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\clearcoat_normal_fragment_maps.glsl.js",
+    "exportVars": [
+      "wP"
+    ],
+    "initVar": "v5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/clearcoat_pars_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\clearcoat_pars_fragment.glsl.js",
+    "exportVars": [
+      "xP"
+    ],
+    "initVar": "w5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/packing.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\packing.glsl.js",
+    "exportVars": [
+      "yP"
+    ],
+    "initVar": "x5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/premultiplied_alpha_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\premultiplied_alpha_fragment.glsl.js",
+    "exportVars": [
+      "zP"
+    ],
+    "initVar": "y5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/project_vertex.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\project_vertex.glsl.js",
+    "exportVars": [
+      "AP"
+    ],
+    "initVar": "z5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/dithering_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\dithering_fragment.glsl.js",
+    "exportVars": [
+      "BP"
+    ],
+    "initVar": "A5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/dithering_pars_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\dithering_pars_fragment.glsl.js",
+    "exportVars": [
+      "CP"
+    ],
+    "initVar": "B5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/roughnessmap_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\roughnessmap_fragment.glsl.js",
+    "exportVars": [
+      "DP"
+    ],
+    "initVar": "C5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/roughnessmap_pars_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\roughnessmap_pars_fragment.glsl.js",
+    "exportVars": [
+      "EP"
+    ],
+    "initVar": "D5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/shadowmap_pars_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\shadowmap_pars_fragment.glsl.js",
+    "exportVars": [
+      "FP"
+    ],
+    "initVar": "E5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/shadowmap_pars_vertex.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\shadowmap_pars_vertex.glsl.js",
+    "exportVars": [
+      "GP"
+    ],
+    "initVar": "F5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/shadowmap_vertex.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\shadowmap_vertex.glsl.js",
+    "exportVars": [
+      "HP"
+    ],
+    "initVar": "G5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/shadowmask_pars_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\shadowmask_pars_fragment.glsl.js",
+    "exportVars": [
+      "IP"
+    ],
+    "initVar": "H5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/skinbase_vertex.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\skinbase_vertex.glsl.js",
+    "exportVars": [
+      "JP"
+    ],
+    "initVar": "I5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/skinning_pars_vertex.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\skinning_pars_vertex.glsl.js",
+    "exportVars": [
+      "KP"
+    ],
+    "initVar": "J5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/skinning_vertex.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\skinning_vertex.glsl.js",
+    "exportVars": [
+      "LP"
+    ],
+    "initVar": "K5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/skinnormal_vertex.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\skinnormal_vertex.glsl.js",
+    "exportVars": [
+      "MP"
+    ],
+    "initVar": "L5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/specularmap_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\specularmap_fragment.glsl.js",
+    "exportVars": [
+      "NP"
+    ],
+    "initVar": "M5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/specularmap_pars_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\specularmap_pars_fragment.glsl.js",
+    "exportVars": [
+      "OP"
+    ],
+    "initVar": "N5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/tonemapping_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\tonemapping_fragment.glsl.js",
+    "exportVars": [
+      "PP"
+    ],
+    "initVar": "O5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/tonemapping_pars_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\tonemapping_pars_fragment.glsl.js",
+    "exportVars": [
+      "QP"
+    ],
+    "initVar": "P5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/unpack_matrix.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\unpack_matrix.glsl.js",
+    "exportVars": [
+      "RP"
+    ],
+    "initVar": "Q5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/unpack_matrix_frag.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\unpack_matrix_frag.glsl.js",
+    "exportVars": [
+      "SP"
+    ],
+    "initVar": "R5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/uv_pars_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\uv_pars_fragment.glsl.js",
+    "exportVars": [
+      "TP"
+    ],
+    "initVar": "S5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/uv_pars_vertex.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\uv_pars_vertex.glsl.js",
+    "exportVars": [
+      "UP"
+    ],
+    "initVar": "T5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/uv_vertex.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\uv_vertex.glsl.js",
+    "exportVars": [
+      "VP"
+    ],
+    "initVar": "U5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/uv2_pars_fragment.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\uv2_pars_fragment.glsl.js",
+    "exportVars": [
+      "WP"
+    ],
+    "initVar": "V5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/uv2_pars_vertex.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\uv2_pars_vertex.glsl.js",
+    "exportVars": [
+      "XP"
+    ],
+    "initVar": "W5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/uv2_vertex.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\uv2_vertex.glsl.js",
+    "exportVars": [
+      "YP"
+    ],
+    "initVar": "X5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk/worldpos_vertex.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk\\worldpos_vertex.glsl.js",
+    "exportVars": [
+      "ZP"
+    ],
+    "initVar": "Y5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderLib/background_frag.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderLib\\background_frag.glsl.js",
+    "exportVars": [
+      "$P"
+    ],
+    "initVar": "Z5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderLib/background_vert.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderLib\\background_vert.glsl.js",
+    "exportVars": [
+      "aQ"
+    ],
+    "initVar": "$5",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderLib/cube_frag.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderLib\\cube_frag.glsl.js",
+    "exportVars": [
+      "bQ"
+    ],
+    "initVar": "a6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderLib/cube_vert.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderLib\\cube_vert.glsl.js",
+    "exportVars": [
+      "cQ"
+    ],
+    "initVar": "b6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderLib/depth_frag.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderLib\\depth_frag.glsl.js",
+    "exportVars": [
+      "dQ"
+    ],
+    "initVar": "c6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderLib/depth_vert.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderLib\\depth_vert.glsl.js",
+    "exportVars": [
+      "eQ"
+    ],
+    "initVar": "d6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderLib/distanceRGBA_frag.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderLib\\distanceRGBA_frag.glsl.js",
+    "exportVars": [
+      "fQ"
+    ],
+    "initVar": "e6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderLib/distanceRGBA_vert.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderLib\\distanceRGBA_vert.glsl.js",
+    "exportVars": [
+      "gQ"
+    ],
+    "initVar": "f6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderLib/equirect_frag.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderLib\\equirect_frag.glsl.js",
+    "exportVars": [
+      "hQ"
+    ],
+    "initVar": "g6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderLib/equirect_vert.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderLib\\equirect_vert.glsl.js",
+    "exportVars": [
+      "iQ"
+    ],
+    "initVar": "h6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderLib/linedashed_frag.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderLib\\linedashed_frag.glsl.js",
+    "exportVars": [
+      "jQ"
+    ],
+    "initVar": "i6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderLib/linedashed_vert.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderLib\\linedashed_vert.glsl.js",
+    "exportVars": [
+      "kQ"
+    ],
+    "initVar": "j6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderLib/meshbasic_frag.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderLib\\meshbasic_frag.glsl.js",
+    "exportVars": [
+      "lQ"
+    ],
+    "initVar": "k6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderLib/meshbasic_vert.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderLib\\meshbasic_vert.glsl.js",
+    "exportVars": [
+      "mQ"
+    ],
+    "initVar": "l6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderLib/meshlambert_frag.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderLib\\meshlambert_frag.glsl.js",
+    "exportVars": [
+      "nQ"
+    ],
+    "initVar": "m6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderLib/meshlambert_vert.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderLib\\meshlambert_vert.glsl.js",
+    "exportVars": [
+      "oQ"
+    ],
+    "initVar": "n6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderLib/meshmatcap_frag.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderLib\\meshmatcap_frag.glsl.js",
+    "exportVars": [
+      "pQ"
+    ],
+    "initVar": "o6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderLib/meshmatcap_vert.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderLib\\meshmatcap_vert.glsl.js",
+    "exportVars": [
+      "qQ"
+    ],
+    "initVar": "p6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderLib/meshtoon_frag.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderLib\\meshtoon_frag.glsl.js",
+    "exportVars": [
+      "rQ"
+    ],
+    "initVar": "q6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderLib/meshtoon_vert.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderLib\\meshtoon_vert.glsl.js",
+    "exportVars": [
+      "sQ"
+    ],
+    "initVar": "r6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderLib/meshphong_frag.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderLib\\meshphong_frag.glsl.js",
+    "exportVars": [
+      "tQ"
+    ],
+    "initVar": "s6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderLib/meshphong_vert.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderLib\\meshphong_vert.glsl.js",
+    "exportVars": [
+      "uQ"
+    ],
+    "initVar": "t6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderLib/meshphysical_frag.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderLib\\meshphysical_frag.glsl.js",
+    "exportVars": [
+      "vQ"
+    ],
+    "initVar": "u6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderLib/meshphysical_vert.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderLib\\meshphysical_vert.glsl.js",
+    "exportVars": [
+      "wQ"
+    ],
+    "initVar": "v6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderLib/normal_frag.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderLib\\normal_frag.glsl.js",
+    "exportVars": [
+      "xQ"
+    ],
+    "initVar": "w6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderLib/normal_vert.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderLib\\normal_vert.glsl.js",
+    "exportVars": [
+      "yQ"
+    ],
+    "initVar": "x6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderLib/points_frag.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderLib\\points_frag.glsl.js",
+    "exportVars": [
+      "zQ"
+    ],
+    "initVar": "y6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderLib/points_vert.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderLib\\points_vert.glsl.js",
+    "exportVars": [
+      "AQ"
+    ],
+    "initVar": "z6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderLib/shadow_frag.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderLib\\shadow_frag.glsl.js",
+    "exportVars": [
+      "BQ"
+    ],
+    "initVar": "A6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderLib/shadow_vert.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderLib\\shadow_vert.glsl.js",
+    "exportVars": [
+      "CQ"
+    ],
+    "initVar": "B6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderLib/sprite_frag.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderLib\\sprite_frag.glsl.js",
+    "exportVars": [
+      "DQ"
+    ],
+    "initVar": "C6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderLib/sprite_vert.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderLib\\sprite_vert.glsl.js",
+    "exportVars": [
+      "EQ"
+    ],
+    "initVar": "D6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderChunk.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderChunk.js",
+    "exportVars": [
+      "sd"
+    ],
+    "initVar": "Kw",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderLib.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderLib.js",
+    "exportVars": [
+      "ji"
+    ],
+    "initVar": "Lw",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/webgl/WebGLBackground.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\webgl\\WebGLBackground.js",
+    "exportVars": [],
+    "initVar": "E6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/webgl/WebGLBindingStates.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\webgl\\WebGLBindingStates.js",
+    "exportVars": [],
+    "initVar": "F6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/webgl/WebGLBufferRenderer.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\webgl\\WebGLBufferRenderer.js",
+    "exportVars": [],
+    "initVar": "G6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/webgl/WebGLCapabilities.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\webgl\\WebGLCapabilities.js",
+    "exportVars": [],
+    "initVar": "H6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/webgl/WebGLClipping.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\webgl\\WebGLClipping.js",
+    "exportVars": [],
+    "initVar": "I6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/webgl/WebGLExtensions.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\webgl\\WebGLExtensions.js",
+    "exportVars": [],
+    "initVar": "J6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/webgl/WebGLIndexedBufferRenderer.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\webgl\\WebGLIndexedBufferRenderer.js",
+    "exportVars": [],
+    "initVar": "K6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/webgl/blurrer.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\webgl\\blurrer.js",
+    "exportVars": [
+      "GG",
+      "eq",
+      "Ky",
+      "Ly",
+      "My",
+      "Ny",
+      "Rn"
+    ],
+    "initVar": "L6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/webgl/WebGLScreenLightManager.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\webgl\\WebGLScreenLightManager.js",
+    "exportVars": [
+      "BI"
+    ],
+    "initVar": "M6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/webgl/WebGLInfo.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\webgl\\WebGLInfo.js",
+    "exportVars": [],
+    "initVar": "N6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/webgl/WebGLMaterials.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\webgl\\WebGLMaterials.js",
+    "exportVars": [],
+    "initVar": "O6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/webgl/WebGLUniformsGroups.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\webgl\\WebGLUniformsGroups.js",
+    "exportVars": [],
+    "initVar": "P6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/core/UniformsGroup.js",
+    "writtenTo": "..\\dvlp-three\\src\\core\\UniformsGroup.js",
+    "exportVars": [
+      "FQ",
+      "HI"
+    ],
+    "initVar": "Q6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/core/Uniform.js",
+    "writtenTo": "..\\dvlp-three\\src\\core\\Uniform.js",
+    "exportVars": [],
+    "initVar": "GQ",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/webgl/WebGLMorphtargets.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\webgl\\WebGLMorphtargets.js",
+    "exportVars": [],
+    "initVar": "R6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/textures/CubeTexture.js",
+    "writtenTo": "..\\dvlp-three\\src\\textures\\CubeTexture.js",
+    "exportVars": [],
+    "initVar": "Mw",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/textures/DataTexture3D.js",
+    "writtenTo": "..\\dvlp-three\\src\\textures\\DataTexture3D.js",
+    "exportVars": [],
+    "initVar": "HQ",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/textures/DepthTexture.js",
+    "writtenTo": "..\\dvlp-three\\src\\textures\\DepthTexture.js",
+    "exportVars": [],
+    "initVar": "WC",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/webgl/WebGLUniforms.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\webgl\\WebGLUniforms.js",
+    "exportVars": [
+      "Ty",
+      "NG",
+      "OG",
+      "Uy",
+      "Sy",
+      "cm",
+      "yj",
+      "Ry",
+      "Qy",
+      "Py",
+      "Vy",
+      "Wy",
+      "Bt",
+      "XC",
+      "YC"
+    ],
+    "initVar": "IQ",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/webgl/WebGLShader.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\webgl\\WebGLShader.js",
+    "exportVars": [],
+    "initVar": "S6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/webgl/WebGLProgram.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\webgl\\WebGLProgram.js",
+    "exportVars": [
+      "kH",
+      "Ct",
+      "dz",
+      "cz"
+    ],
+    "initVar": "T6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/webgl/WebGLPrograms.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\webgl\\WebGLPrograms.js",
+    "exportVars": [
+      "lq"
+    ],
+    "initVar": "U6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/webgl/WebGLProperties.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\webgl\\WebGLProperties.js",
+    "exportVars": [],
+    "initVar": "V6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/webgl/WebGLRenderLists.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\webgl\\WebGLRenderLists.js",
+    "exportVars": [],
+    "initVar": "JQ",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/webgl/WebGLLights.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\webgl\\WebGLLights.js",
+    "exportVars": [
+      "Gt"
+    ],
+    "initVar": "W6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/webgl/WebGLRenderStates.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\webgl\\WebGLRenderStates.js",
+    "exportVars": [],
+    "initVar": "X6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/materials/MeshDepthMaterial.js",
+    "writtenTo": "..\\dvlp-three\\src\\materials\\MeshDepthMaterial.js",
+    "exportVars": [],
+    "initVar": "KQ",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/materials/MeshDistanceMaterial.js",
+    "writtenTo": "..\\dvlp-three\\src\\materials\\MeshDistanceMaterial.js",
+    "exportVars": [],
+    "initVar": "LQ",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderLib/vsm_frag.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderLib\\vsm_frag.glsl.js",
+    "exportVars": [
+      "pH"
+    ],
+    "initVar": "Y6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/shaders/ShaderLib/vsm_vert.glsl.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\shaders\\ShaderLib\\vsm_vert.glsl.js",
+    "exportVars": [
+      "oH"
+    ],
+    "initVar": "Z6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/webgl/WebGLShadowMap.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\webgl\\WebGLShadowMap.js",
+    "exportVars": [
+      "Ji"
+    ],
+    "initVar": "$6",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/webgl/WebGLState.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\webgl\\WebGLState.js",
+    "exportVars": [
+      "AH",
+      "jz",
+      "pq"
+    ],
+    "initVar": "a7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/webgl/WebGLTextures.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\webgl\\WebGLTextures.js",
+    "exportVars": [],
+    "initVar": "b7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/webgl/WebGLUtils.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\webgl\\WebGLUtils.js",
+    "exportVars": [],
+    "initVar": "MQ",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/renderers/WebGLRenderer.js",
+    "writtenTo": "..\\dvlp-three\\src\\renderers\\WebGLRenderer.js",
+    "exportVars": [
+      "$n"
+    ],
+    "initVar": "c7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/scenes/FogExp2.js",
+    "writtenTo": "..\\dvlp-three\\src\\scenes\\FogExp2.js",
+    "exportVars": [],
+    "initVar": "NQ",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/scenes/Fog.js",
+    "writtenTo": "..\\dvlp-three\\src\\scenes\\Fog.js",
+    "exportVars": [],
+    "initVar": "OQ",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/core/InterleavedBuffer.js",
+    "writtenTo": "..\\dvlp-three\\src\\core\\InterleavedBuffer.js",
+    "exportVars": [],
+    "initVar": "ZC",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/core/InterleavedBufferAttribute.js",
+    "writtenTo": "..\\dvlp-three\\src\\core\\InterleavedBufferAttribute.js",
+    "exportVars": [
+      "pl"
+    ],
+    "initVar": "$C",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/materials/SpriteMaterial.js",
+    "writtenTo": "..\\dvlp-three\\src\\materials\\SpriteMaterial.js",
+    "exportVars": [],
+    "initVar": "PQ",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/objects/Sprite.js",
+    "writtenTo": "..\\dvlp-three\\src\\objects\\Sprite.js",
+    "exportVars": [
+      "bo",
+      "ep",
+      "gn",
+      "hn",
+      "lm",
+      "co",
+      "Mz",
+      "es",
+      "fp",
+      "gs",
+      "aD",
+      "Nw",
+      "bD"
+    ],
+    "initVar": "QQ",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/objects/LOD.js",
+    "writtenTo": "..\\dvlp-three\\src\\objects\\LOD.js",
+    "exportVars": [
+      "hs",
+      "cD"
+    ],
+    "initVar": "RQ",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/objects/Bone.js",
+    "writtenTo": "..\\dvlp-three\\src\\objects\\Bone.js",
+    "exportVars": [],
+    "initVar": "Ow",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/objects/Skeleton.js",
+    "writtenTo": "..\\dvlp-three\\src\\objects\\Skeleton.js",
+    "exportVars": [],
+    "initVar": "dD",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/objects/SkinnedMesh.js",
+    "writtenTo": "..\\dvlp-three\\src\\objects\\SkinnedMesh.js",
+    "exportVars": [
+      "ql"
+    ],
+    "initVar": "SQ",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/objects/BatchedMesh.js",
+    "writtenTo": "..\\dvlp-three\\src\\objects\\BatchedMesh.js",
+    "exportVars": [],
+    "initVar": "d7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/objects/InstancedMesh.js",
+    "writtenTo": "..\\dvlp-three\\src\\objects\\InstancedMesh.js",
+    "exportVars": [
+      "eD",
+      "fD",
+      "is",
+      "gp"
+    ],
+    "initVar": "TQ",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/materials/LineBasicMaterial.js",
+    "writtenTo": "..\\dvlp-three\\src\\materials\\LineBasicMaterial.js",
+    "exportVars": [],
+    "initVar": "dg",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/objects/Line.js",
+    "writtenTo": "..\\dvlp-three\\src\\objects\\Line.js",
+    "exportVars": [
+      "gD",
+      "hD",
+      "iD",
+      "js",
+      "ip"
+    ],
+    "initVar": "hj",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/objects/LineSegments.js",
+    "writtenTo": "..\\dvlp-three\\src\\objects\\LineSegments.js",
+    "exportVars": [
+      "ks",
+      "ls"
+    ],
+    "initVar": "Bi",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/objects/LineLoop.js",
+    "writtenTo": "..\\dvlp-three\\src\\objects\\LineLoop.js",
+    "exportVars": [],
+    "initVar": "jD",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/materials/PointsMaterial.js",
+    "writtenTo": "..\\dvlp-three\\src\\materials\\PointsMaterial.js",
+    "exportVars": [],
+    "initVar": "kD",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/objects/Points.js",
+    "writtenTo": "..\\dvlp-three\\src\\objects\\Points.js",
+    "exportVars": [
+      "lD",
+      "$t",
+      "jp",
+      "ns"
+    ],
+    "initVar": "mD",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/objects/Group.js",
+    "writtenTo": "..\\dvlp-three\\src\\objects\\Group.js",
+    "exportVars": [],
+    "initVar": "nD",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/textures/VideoTexture.js",
+    "writtenTo": "..\\dvlp-three\\src\\textures\\VideoTexture.js",
+    "exportVars": [],
+    "initVar": "UQ",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/textures/CompressedTexture.js",
+    "writtenTo": "..\\dvlp-three\\src\\textures\\CompressedTexture.js",
+    "exportVars": [],
+    "initVar": "oD",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/textures/CanvasTexture.js",
+    "writtenTo": "..\\dvlp-three\\src\\textures\\CanvasTexture.js",
+    "exportVars": [],
+    "initVar": "e7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/geometries/WireframeGeometry.js",
+    "writtenTo": "..\\dvlp-three\\src\\geometries\\WireframeGeometry.js",
+    "exportVars": [],
+    "initVar": "f7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/geometries/ParametricGeometry.js",
+    "writtenTo": "..\\dvlp-three\\src\\geometries\\ParametricGeometry.js",
+    "exportVars": [],
+    "initVar": "g7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/geometries/PolyhedronGeometry.js",
+    "writtenTo": "..\\dvlp-three\\src\\geometries\\PolyhedronGeometry.js",
+    "exportVars": [],
+    "initVar": "os",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/geometries/TetrahedronGeometry.js",
+    "writtenTo": "..\\dvlp-three\\src\\geometries\\TetrahedronGeometry.js",
+    "exportVars": [],
+    "initVar": "h7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/geometries/OctahedronGeometry.js",
+    "writtenTo": "..\\dvlp-three\\src\\geometries\\OctahedronGeometry.js",
+    "exportVars": [],
+    "initVar": "VQ",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/geometries/IcosahedronGeometry.js",
+    "writtenTo": "..\\dvlp-three\\src\\geometries\\IcosahedronGeometry.js",
+    "exportVars": [],
+    "initVar": "i7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/geometries/DodecahedronGeometry.js",
+    "writtenTo": "..\\dvlp-three\\src\\geometries\\DodecahedronGeometry.js",
+    "exportVars": [],
+    "initVar": "j7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/geometries/TubeGeometry.js",
+    "writtenTo": "..\\dvlp-three\\src\\geometries\\TubeGeometry.js",
+    "exportVars": [],
+    "initVar": "k7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/geometries/TorusKnotGeometry.js",
+    "writtenTo": "..\\dvlp-three\\src\\geometries\\TorusKnotGeometry.js",
+    "exportVars": [],
+    "initVar": "l7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/geometries/TorusGeometry.js",
+    "writtenTo": "..\\dvlp-three\\src\\geometries\\TorusGeometry.js",
+    "exportVars": [],
+    "initVar": "m7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/math/polyk.js",
+    "writtenTo": "..\\dvlp-three\\src\\math\\polyk.js",
+    "exportVars": [
+      "qd",
+      "Tz"
+    ],
+    "initVar": "n7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/extras/lib/earcut.js",
+    "writtenTo": "..\\dvlp-three\\src\\extras\\lib\\earcut.js",
+    "exportVars": [],
+    "initVar": "o7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/extras/Earcut.js",
+    "writtenTo": "..\\dvlp-three\\src\\extras\\Earcut.js",
+    "exportVars": [
+      "WQ"
+    ],
+    "initVar": "p7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/extras/ShapeUtils.js",
+    "writtenTo": "..\\dvlp-three\\src\\extras\\ShapeUtils.js",
+    "exportVars": [
+      "mi"
+    ],
+    "initVar": "Pw",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/geometries/ExtrudeGeometry.js",
+    "writtenTo": "..\\dvlp-three\\src\\geometries\\ExtrudeGeometry.js",
+    "exportVars": [
+      "Mi",
+      "PI"
+    ],
+    "initVar": "XQ",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/geometries/TextGeometry.js",
+    "writtenTo": "..\\dvlp-three\\src\\geometries\\TextGeometry.js",
+    "exportVars": [],
+    "initVar": "q7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/geometries/SphereGeometry.js",
+    "writtenTo": "..\\dvlp-three\\src\\geometries\\SphereGeometry.js",
+    "exportVars": [
+      "pD",
+      "xm"
+    ],
+    "initVar": "YQ",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/geometries/RingGeometry.js",
+    "writtenTo": "..\\dvlp-three\\src\\geometries\\RingGeometry.js",
+    "exportVars": [],
+    "initVar": "r7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/geometries/LatheGeometry.js",
+    "writtenTo": "..\\dvlp-three\\src\\geometries\\LatheGeometry.js",
+    "exportVars": [],
+    "initVar": "s7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/geometries/ShapeGeometry.js",
+    "writtenTo": "..\\dvlp-three\\src\\geometries\\ShapeGeometry.js",
+    "exportVars": [],
+    "initVar": "t7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/geometries/EdgesGeometry.js",
+    "writtenTo": "..\\dvlp-three\\src\\geometries\\EdgesGeometry.js",
+    "exportVars": [],
+    "initVar": "u7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/geometries/CylinderGeometry.js",
+    "writtenTo": "..\\dvlp-three\\src\\geometries\\CylinderGeometry.js",
+    "exportVars": [],
+    "initVar": "Qw",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/geometries/ConeGeometry.js",
+    "writtenTo": "..\\dvlp-three\\src\\geometries\\ConeGeometry.js",
+    "exportVars": [],
+    "initVar": "v7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/geometries/CircleGeometry.js",
+    "writtenTo": "..\\dvlp-three\\src\\geometries\\CircleGeometry.js",
+    "exportVars": [],
+    "initVar": "w7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/geometries/Geometries.js",
+    "writtenTo": "..\\dvlp-three\\src\\geometries\\Geometries.js",
+    "exportVars": [],
+    "initVar": "ZQ",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/materials/ShadowMaterial.js",
+    "writtenTo": "..\\dvlp-three\\src\\materials\\ShadowMaterial.js",
+    "exportVars": [],
+    "initVar": "x7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/materials/RawShaderMaterial.js",
+    "writtenTo": "..\\dvlp-three\\src\\materials\\RawShaderMaterial.js",
+    "exportVars": [],
+    "initVar": "y7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/materials/MeshStandardMaterial.js",
+    "writtenTo": "..\\dvlp-three\\src\\materials\\MeshStandardMaterial.js",
+    "exportVars": [],
+    "initVar": "qD",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/materials/MeshPhysicalMaterial.js",
+    "writtenTo": "..\\dvlp-three\\src\\materials\\MeshPhysicalMaterial.js",
+    "exportVars": [],
+    "initVar": "$Q",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/materials/MeshPhongMaterial.js",
+    "writtenTo": "..\\dvlp-three\\src\\materials\\MeshPhongMaterial.js",
+    "exportVars": [],
+    "initVar": "aR",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/materials/MeshToonMaterial.js",
+    "writtenTo": "..\\dvlp-three\\src\\materials\\MeshToonMaterial.js",
+    "exportVars": [],
+    "initVar": "z7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/materials/MeshNormalMaterial.js",
+    "writtenTo": "..\\dvlp-three\\src\\materials\\MeshNormalMaterial.js",
+    "exportVars": [],
+    "initVar": "A7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/materials/MeshLambertMaterial.js",
+    "writtenTo": "..\\dvlp-three\\src\\materials\\MeshLambertMaterial.js",
+    "exportVars": [],
+    "initVar": "B7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/materials/MeshMatcapMaterial.js",
+    "writtenTo": "..\\dvlp-three\\src\\materials\\MeshMatcapMaterial.js",
+    "exportVars": [],
+    "initVar": "C7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/materials/LineDashedMaterial.js",
+    "writtenTo": "..\\dvlp-three\\src\\materials\\LineDashedMaterial.js",
+    "exportVars": [],
+    "initVar": "D7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/materials/Materials.js",
+    "writtenTo": "..\\dvlp-three\\src\\materials\\Materials.js",
+    "exportVars": [],
+    "initVar": "cR",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/animation/AnimationUtils.js",
+    "writtenTo": "..\\dvlp-three\\src\\animation\\AnimationUtils.js",
+    "exportVars": [
+      "Re"
+    ],
+    "initVar": "rD",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/math/Interpolant.js",
+    "writtenTo": "..\\dvlp-three\\src\\math\\Interpolant.js",
+    "exportVars": [],
+    "initVar": "kp",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/math/interpolants/CubicInterpolant.js",
+    "writtenTo": "..\\dvlp-three\\src\\math\\interpolants\\CubicInterpolant.js",
+    "exportVars": [],
+    "initVar": "dR",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/math/interpolants/LinearInterpolant.js",
+    "writtenTo": "..\\dvlp-three\\src\\math\\interpolants\\LinearInterpolant.js",
+    "exportVars": [],
+    "initVar": "sD",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/math/interpolants/DiscreteInterpolant.js",
+    "writtenTo": "..\\dvlp-three\\src\\math\\interpolants\\DiscreteInterpolant.js",
+    "exportVars": [],
+    "initVar": "eR",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/animation/KeyframeTrack.js",
+    "writtenTo": "..\\dvlp-three\\src\\animation\\KeyframeTrack.js",
+    "exportVars": [],
+    "initVar": "rl",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/animation/tracks/BooleanKeyframeTrack.js",
+    "writtenTo": "..\\dvlp-three\\src\\animation\\tracks\\BooleanKeyframeTrack.js",
+    "exportVars": [],
+    "initVar": "fR",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/animation/tracks/ColorKeyframeTrack.js",
+    "writtenTo": "..\\dvlp-three\\src\\animation\\tracks\\ColorKeyframeTrack.js",
+    "exportVars": [],
+    "initVar": "gR",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/animation/tracks/NumberKeyframeTrack.js",
+    "writtenTo": "..\\dvlp-three\\src\\animation\\tracks\\NumberKeyframeTrack.js",
+    "exportVars": [],
+    "initVar": "tD",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/math/interpolants/QuaternionLinearInterpolant.js",
+    "writtenTo": "..\\dvlp-three\\src\\math\\interpolants\\QuaternionLinearInterpolant.js",
+    "exportVars": [],
+    "initVar": "hR",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/animation/tracks/QuaternionKeyframeTrack.js",
+    "writtenTo": "..\\dvlp-three\\src\\animation\\tracks\\QuaternionKeyframeTrack.js",
+    "exportVars": [],
+    "initVar": "uD",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/animation/tracks/StringKeyframeTrack.js",
+    "writtenTo": "..\\dvlp-three\\src\\animation\\tracks\\StringKeyframeTrack.js",
+    "exportVars": [],
+    "initVar": "iR",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/animation/tracks/VectorKeyframeTrack.js",
+    "writtenTo": "..\\dvlp-three\\src\\animation\\tracks\\VectorKeyframeTrack.js",
+    "exportVars": [],
+    "initVar": "vD",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/animation/AnimationClip.js",
+    "writtenTo": "..\\dvlp-three\\src\\animation\\AnimationClip.js",
+    "exportVars": [],
+    "initVar": "lp",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/loaders/Cache.js",
+    "writtenTo": "..\\dvlp-three\\src\\loaders\\Cache.js",
+    "exportVars": [
+      "gk"
+    ],
+    "initVar": "Rw",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/loaders/LoadingManager.js",
+    "writtenTo": "..\\dvlp-three\\src\\loaders\\LoadingManager.js",
+    "exportVars": [
+      "tu"
+    ],
+    "initVar": "ps",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/loaders/FileLoader.js",
+    "writtenTo": "..\\dvlp-three\\src\\loaders\\FileLoader.js",
+    "exportVars": [],
+    "initVar": "Hh",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/loaders/Loader.js",
+    "writtenTo": "..\\dvlp-three\\src\\loaders\\Loader.js",
+    "exportVars": [],
+    "initVar": "eg",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/loaders/AnimationLoader.js",
+    "writtenTo": "..\\dvlp-three\\src\\loaders\\AnimationLoader.js",
+    "exportVars": [],
+    "initVar": "E7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/loaders/CompressedTextureLoader.js",
+    "writtenTo": "..\\dvlp-three\\src\\loaders\\CompressedTextureLoader.js",
+    "exportVars": [],
+    "initVar": "F7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/loaders/DataTextureLoader.js",
+    "writtenTo": "..\\dvlp-three\\src\\loaders\\DataTextureLoader.js",
+    "exportVars": [],
+    "initVar": "G7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/loaders/ImageLoader.js",
+    "writtenTo": "..\\dvlp-three\\src\\loaders\\ImageLoader.js",
+    "exportVars": [
+      "Sw"
+    ],
+    "initVar": "Tw",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/loaders/CubeTextureLoader.js",
+    "writtenTo": "..\\dvlp-three\\src\\loaders\\CubeTextureLoader.js",
+    "exportVars": [],
+    "initVar": "H7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/loaders/TextureLoader.js",
+    "writtenTo": "..\\dvlp-three\\src\\loaders\\TextureLoader.js",
+    "exportVars": [
+      "cA",
+      "dA"
+    ],
+    "initVar": "jR",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/extras/core/Curve.js",
+    "writtenTo": "..\\dvlp-three\\src\\extras\\core\\Curve.js",
+    "exportVars": [],
+    "initVar": "Ci",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/extras/curves/EllipseCurve.js",
+    "writtenTo": "..\\dvlp-three\\src\\extras\\curves\\EllipseCurve.js",
+    "exportVars": [],
+    "initVar": "wD",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/extras/curves/ArcCurve.js",
+    "writtenTo": "..\\dvlp-three\\src\\extras\\curves\\ArcCurve.js",
+    "exportVars": [],
+    "initVar": "I7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/extras/curves/CatmullRomCurve3.js",
+    "writtenTo": "..\\dvlp-three\\src\\extras\\curves\\CatmullRomCurve3.js",
+    "exportVars": [
+      "qs",
+      "Uw",
+      "Vw",
+      "Ww"
+    ],
+    "initVar": "J7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/extras/core/Interpolations.js",
+    "writtenTo": "..\\dvlp-three\\src\\extras\\core\\Interpolations.js",
+    "exportVars": [],
+    "initVar": "rs",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/extras/curves/CubicBezierCurve.js",
+    "writtenTo": "..\\dvlp-three\\src\\extras\\curves\\CubicBezierCurve.js",
+    "exportVars": [],
+    "initVar": "kR",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/extras/curves/CubicBezierCurve3.js",
+    "writtenTo": "..\\dvlp-three\\src\\extras\\curves\\CubicBezierCurve3.js",
+    "exportVars": [],
+    "initVar": "K7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/extras/curves/LineCurve.js",
+    "writtenTo": "..\\dvlp-three\\src\\extras\\curves\\LineCurve.js",
+    "exportVars": [],
+    "initVar": "lR",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/extras/curves/LineCurve3.js",
+    "writtenTo": "..\\dvlp-three\\src\\extras\\curves\\LineCurve3.js",
+    "exportVars": [],
+    "initVar": "L7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/extras/curves/QuadraticBezierCurve.js",
+    "writtenTo": "..\\dvlp-three\\src\\extras\\curves\\QuadraticBezierCurve.js",
+    "exportVars": [],
+    "initVar": "mR",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/extras/curves/QuadraticBezierCurve3.js",
+    "writtenTo": "..\\dvlp-three\\src\\extras\\curves\\QuadraticBezierCurve3.js",
+    "exportVars": [],
+    "initVar": "M7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/extras/curves/SplineCurve.js",
+    "writtenTo": "..\\dvlp-three\\src\\extras\\curves\\SplineCurve.js",
+    "exportVars": [],
+    "initVar": "nR",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/extras/curves/Curves.js",
+    "writtenTo": "..\\dvlp-three\\src\\extras\\curves\\Curves.js",
+    "exportVars": [],
+    "initVar": "xD",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/extras/core/CurvePath.js",
+    "writtenTo": "..\\dvlp-three\\src\\extras\\core\\CurvePath.js",
+    "exportVars": [],
+    "initVar": "oR",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/extras/core/Path.js",
+    "writtenTo": "..\\dvlp-three\\src\\extras\\core\\Path.js",
+    "exportVars": [],
+    "initVar": "yD",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/extras/core/Shape.js",
+    "writtenTo": "..\\dvlp-three\\src\\extras\\core\\Shape.js",
+    "exportVars": [],
+    "initVar": "zD",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/lights/Light.js",
+    "writtenTo": "..\\dvlp-three\\src\\lights\\Light.js",
+    "exportVars": [],
+    "initVar": "hk",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/lights/HemisphereLight.js",
+    "writtenTo": "..\\dvlp-three\\src\\lights\\HemisphereLight.js",
+    "exportVars": [],
+    "initVar": "pR",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/lights/LightShadow.js",
+    "writtenTo": "..\\dvlp-three\\src\\lights\\LightShadow.js",
+    "exportVars": [],
+    "initVar": "Yw",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/lights/SpotLightShadow.js",
+    "writtenTo": "..\\dvlp-three\\src\\lights\\SpotLightShadow.js",
+    "exportVars": [],
+    "initVar": "qR",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/math/Spherical.js",
+    "writtenTo": "..\\dvlp-three\\src\\math\\Spherical.js",
+    "exportVars": [],
+    "initVar": "rR",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/lights/SpotLight.js",
+    "writtenTo": "..\\dvlp-three\\src\\lights\\SpotLight.js",
+    "exportVars": [
+      "Ih",
+      "jn",
+      "AD"
+    ],
+    "initVar": "BD",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/lights/PointLightShadow.js",
+    "writtenTo": "..\\dvlp-three\\src\\lights\\PointLightShadow.js",
+    "exportVars": [],
+    "initVar": "N7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/lights/PointLight.js",
+    "writtenTo": "..\\dvlp-three\\src\\lights\\PointLight.js",
+    "exportVars": [],
+    "initVar": "CD",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/cameras/OrthographicCamera.js",
+    "writtenTo": "..\\dvlp-three\\src\\cameras\\OrthographicCamera.js",
+    "exportVars": [],
+    "initVar": "Zw",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/lights/DirectionalLightShadow.js",
+    "writtenTo": "..\\dvlp-three\\src\\lights\\DirectionalLightShadow.js",
+    "exportVars": [],
+    "initVar": "sR",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/lights/DirectionalLight.js",
+    "writtenTo": "..\\dvlp-three\\src\\lights\\DirectionalLight.js",
+    "exportVars": [],
+    "initVar": "DD",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/lights/AmbientLight.js",
+    "writtenTo": "..\\dvlp-three\\src\\lights\\AmbientLight.js",
+    "exportVars": [],
+    "initVar": "tR",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/lights/RectAreaLight.js",
+    "writtenTo": "..\\dvlp-three\\src\\lights\\RectAreaLight.js",
+    "exportVars": [
+      "uR"
+    ],
+    "initVar": "vR",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/math/SphericalHarmonics3.js",
+    "writtenTo": "..\\dvlp-three\\src\\math\\SphericalHarmonics3.js",
+    "exportVars": [],
+    "initVar": "wR",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/lights/LightProbe.js",
+    "writtenTo": "..\\dvlp-three\\src\\lights\\LightProbe.js",
+    "exportVars": [],
+    "initVar": "$w",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/loaders/MaterialLoader.js",
+    "writtenTo": "..\\dvlp-three\\src\\loaders\\MaterialLoader.js",
+    "exportVars": [],
+    "initVar": "xR",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/loaders/LoaderUtils.js",
+    "writtenTo": "..\\dvlp-three\\src\\loaders\\LoaderUtils.js",
+    "exportVars": [
+      "sl"
+    ],
+    "initVar": "ax",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/core/InstancedBufferGeometry.js",
+    "writtenTo": "..\\dvlp-three\\src\\core\\InstancedBufferGeometry.js",
+    "exportVars": [],
+    "initVar": "yR",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/core/InstancedBufferAttribute.js",
+    "writtenTo": "..\\dvlp-three\\src\\core\\InstancedBufferAttribute.js",
+    "exportVars": [],
+    "initVar": "zR",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/loaders/BufferGeometryLoader.js",
+    "writtenTo": "..\\dvlp-three\\src\\loaders\\BufferGeometryLoader.js",
+    "exportVars": [
+      "bx"
+    ],
+    "initVar": "AR",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/loaders/JSONLoader.js",
+    "writtenTo": "..\\dvlp-three\\src\\loaders\\JSONLoader.js",
+    "exportVars": [],
+    "initVar": "O7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/loaders/ObjectLoader.js",
+    "writtenTo": "..\\dvlp-three\\src\\loaders\\ObjectLoader.js",
+    "exportVars": [
+      "BR",
+      "ED",
+      "FD"
+    ],
+    "initVar": "P7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/loaders/ImageBitmapLoader.js",
+    "writtenTo": "..\\dvlp-three\\src\\loaders\\ImageBitmapLoader.js",
+    "exportVars": [],
+    "initVar": "Q7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/extras/core/ShapePath.js",
+    "writtenTo": "..\\dvlp-three\\src\\extras\\core\\ShapePath.js",
+    "exportVars": [],
+    "initVar": "CR",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/extras/core/Font.js",
+    "writtenTo": "..\\dvlp-three\\src\\extras\\core\\Font.js",
+    "exportVars": [],
+    "initVar": "DR",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/loaders/FontLoader.js",
+    "writtenTo": "..\\dvlp-three\\src\\loaders\\FontLoader.js",
+    "exportVars": [],
+    "initVar": "R7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/audio/AudioContext.js",
+    "writtenTo": "..\\dvlp-three\\src\\audio\\AudioContext.js",
+    "exportVars": [
+      "cx",
+      "kA"
+    ],
+    "initVar": "GD",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/loaders/AudioLoader.js",
+    "writtenTo": "..\\dvlp-three\\src\\loaders\\AudioLoader.js",
+    "exportVars": [],
+    "initVar": "S7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/lights/ScreenLight.js",
+    "writtenTo": "..\\dvlp-three\\src\\lights\\ScreenLight.js",
+    "exportVars": [
+      "ER",
+      "HD"
+    ],
+    "initVar": "T7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/lights/HemisphereLightProbe.js",
+    "writtenTo": "..\\dvlp-three\\src\\lights\\HemisphereLightProbe.js",
+    "exportVars": [],
+    "initVar": "U7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/lights/AmbientLightProbe.js",
+    "writtenTo": "..\\dvlp-three\\src\\lights\\AmbientLightProbe.js",
+    "exportVars": [],
+    "initVar": "V7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/cameras/StereoCamera.js",
+    "writtenTo": "..\\dvlp-three\\src\\cameras\\StereoCamera.js",
+    "exportVars": [
+      "ID",
+      "JD"
+    ],
+    "initVar": "W7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/cameras/ArrayCamera.js",
+    "writtenTo": "..\\dvlp-three\\src\\cameras\\ArrayCamera.js",
+    "exportVars": [],
+    "initVar": "X7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/audio/AudioListener.js",
+    "writtenTo": "..\\dvlp-three\\src\\audio\\AudioListener.js",
+    "exportVars": [],
+    "initVar": "Y7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/audio/Audio.js",
+    "writtenTo": "..\\dvlp-three\\src\\audio\\Audio.js",
+    "exportVars": [],
+    "initVar": "FR",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/audio/PositionalAudio.js",
+    "writtenTo": "..\\dvlp-three\\src\\audio\\PositionalAudio.js",
+    "exportVars": [
+      "KD"
+    ],
+    "initVar": "Z7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/audio/AudioAnalyser.js",
+    "writtenTo": "..\\dvlp-three\\src\\audio\\AudioAnalyser.js",
+    "exportVars": [],
+    "initVar": "$7",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/animation/PropertyMixer.js",
+    "writtenTo": "..\\dvlp-three\\src\\animation\\PropertyMixer.js",
+    "exportVars": [],
+    "initVar": "GR",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/animation/PropertyBinding.js",
+    "writtenTo": "..\\dvlp-three\\src\\animation\\PropertyBinding.js",
+    "exportVars": [
+      "HR",
+      "IR",
+      "JR",
+      "KR",
+      "LR",
+      "MR",
+      "NR"
+    ],
+    "initVar": "dx",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/animation/AnimationObjectGroup.js",
+    "writtenTo": "..\\dvlp-three\\src\\animation\\AnimationObjectGroup.js",
+    "exportVars": [],
+    "initVar": "a8",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/animation/AnimationAction.js",
+    "writtenTo": "..\\dvlp-three\\src\\animation\\AnimationAction.js",
+    "exportVars": [],
+    "initVar": "b8",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/animation/AnimationMixer.js",
+    "writtenTo": "..\\dvlp-three\\src\\animation\\AnimationMixer.js",
+    "exportVars": [],
+    "initVar": "c8",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/core/Raycaster.js",
+    "writtenTo": "..\\dvlp-three\\src\\core\\Raycaster.js",
+    "exportVars": [],
+    "initVar": "d8",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/core/Clock.js",
+    "writtenTo": "..\\dvlp-three\\src\\core\\Clock.js",
+    "exportVars": [],
+    "initVar": "e8",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/math/Cylindrical.js",
+    "writtenTo": "..\\dvlp-three\\src\\math\\Cylindrical.js",
+    "exportVars": [],
+    "initVar": "f8",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/math/Box2.js",
+    "writtenTo": "..\\dvlp-three\\src\\math\\Box2.js",
+    "exportVars": [
+      "LD"
+    ],
+    "initVar": "g8",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/math/Line3.js",
+    "writtenTo": "..\\dvlp-three\\src\\math\\Line3.js",
+    "exportVars": [
+      "MD",
+      "ss"
+    ],
+    "initVar": "h8",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/extras/objects/ImmediateRenderObject.js",
+    "writtenTo": "..\\dvlp-three\\src\\extras\\objects\\ImmediateRenderObject.js",
+    "exportVars": [],
+    "initVar": "i8",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/helpers/SpotLightHelper.js",
+    "writtenTo": "..\\dvlp-three\\src\\helpers\\SpotLightHelper.js",
+    "exportVars": [
+      "ND"
+    ],
+    "initVar": "j8",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/helpers/SkeletonHelper.js",
+    "writtenTo": "..\\dvlp-three\\src\\helpers\\SkeletonHelper.js",
+    "exportVars": [
+      "ik",
+      "ts",
+      "ex"
+    ],
+    "initVar": "k8",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/helpers/PointLightHelper.js",
+    "writtenTo": "..\\dvlp-three\\src\\helpers\\PointLightHelper.js",
+    "exportVars": [],
+    "initVar": "l8",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/helpers/HemisphereLightHelper.js",
+    "writtenTo": "..\\dvlp-three\\src\\helpers\\HemisphereLightHelper.js",
+    "exportVars": [
+      "OR",
+      "OD",
+      "PD"
+    ],
+    "initVar": "m8",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/helpers/GridHelper.js",
+    "writtenTo": "..\\dvlp-three\\src\\helpers\\GridHelper.js",
+    "exportVars": [],
+    "initVar": "n8",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/helpers/PolarGridHelper.js",
+    "writtenTo": "..\\dvlp-three\\src\\helpers\\PolarGridHelper.js",
+    "exportVars": [],
+    "initVar": "o8",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/helpers/DirectionalLightHelper.js",
+    "writtenTo": "..\\dvlp-three\\src\\helpers\\DirectionalLightHelper.js",
+    "exportVars": [
+      "QD",
+      "us",
+      "RD"
+    ],
+    "initVar": "p8",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/helpers/CameraHelper.js",
+    "writtenTo": "..\\dvlp-three\\src\\helpers\\CameraHelper.js",
+    "exportVars": [
+      "Sq",
+      "ef"
+    ],
+    "initVar": "q8",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/helpers/BoxHelper.js",
+    "writtenTo": "..\\dvlp-three\\src\\helpers\\BoxHelper.js",
+    "exportVars": [
+      "ws"
+    ],
+    "initVar": "r8",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/helpers/Box3Helper.js",
+    "writtenTo": "..\\dvlp-three\\src\\helpers\\Box3Helper.js",
+    "exportVars": [],
+    "initVar": "s8",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/helpers/PlaneHelper.js",
+    "writtenTo": "..\\dvlp-three\\src\\helpers\\PlaneHelper.js",
+    "exportVars": [],
+    "initVar": "t8",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/helpers/ArrowHelper.js",
+    "writtenTo": "..\\dvlp-three\\src\\helpers\\ArrowHelper.js",
+    "exportVars": [
+      "SD",
+      "Eu",
+      "oA"
+    ],
+    "initVar": "u8",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/helpers/AxesHelper.js",
+    "writtenTo": "..\\dvlp-three\\src\\helpers\\AxesHelper.js",
+    "exportVars": [],
+    "initVar": "v8",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/Three.js",
+    "writtenTo": "..\\dvlp-three\\src\\Three.js",
+    "exportVars": [],
+    "initVar": "PR",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/src/extras/helpers/BoundingBoxHelperNoChildren.js",
+    "writtenTo": "..\\dvlp-three\\src\\extras\\helpers\\BoundingBoxHelperNoChildren.js",
+    "exportVars": [
+      "xs"
+    ],
+    "initVar": "w8",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/examples/jsm/utils/BufferGeometryUtils.js",
+    "writtenTo": "..\\dvlp-three\\examples\\jsm\\utils\\BufferGeometryUtils.js",
+    "exportVars": [
+      "Nf"
+    ],
+    "initVar": "x8",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/examples/jsm/utils/Zlib.js",
+    "writtenTo": "..\\dvlp-three\\examples\\jsm\\utils\\Zlib.js",
+    "exportVars": [
+      "kn",
+      "bf",
+      "tl",
+      "ed",
+      "TD",
+      "UD",
+      "fx",
+      "VD",
+      "WD"
+    ],
+    "initVar": "y8",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/examples/jsm/loaders/GLTFLoader.js",
+    "writtenTo": "..\\dvlp-three\\examples\\jsm\\loaders\\GLTFLoader.js",
+    "exportVars": [
+      "XD"
+    ],
+    "initVar": "z8",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/examples/jsm/loaders/DRACOLoader.js",
+    "writtenTo": "..\\dvlp-three\\examples\\jsm\\loaders\\DRACOLoader.js",
+    "exportVars": [
+      "gx",
+      "QR",
+      "YD"
+    ],
+    "initVar": "A8",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/examples/jsm/loaders/TTFLoader.js",
+    "writtenTo": "..\\dvlp-three\\examples\\jsm\\loaders\\TTFLoader.js",
+    "exportVars": [
+      "ZD"
+    ],
+    "initVar": "B8",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/examples/jsm/lights/RectAreaLightUniformsLib.js",
+    "writtenTo": "..\\dvlp-three\\examples\\jsm\\lights\\RectAreaLightUniformsLib.js",
+    "exportVars": [
+      "$D",
+      "RR"
+    ],
+    "initVar": "C8",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/examples/jsm/helpers/RectAreaLightHelper.js",
+    "writtenTo": "..\\dvlp-three\\examples\\jsm\\helpers\\RectAreaLightHelper.js",
+    "exportVars": [],
+    "initVar": "D8",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/examples/jsm/helpers/RectAreaLightHelper2.js",
+    "writtenTo": "..\\dvlp-three\\examples\\jsm\\helpers\\RectAreaLightHelper2.js",
+    "exportVars": [],
+    "initVar": "E8",
+    "params": []
+  },
+  {
+    "file": "src/js/_THREE.js",
+    "writtenTo": "src\\js\\_THREE.js",
+    "exportVars": [],
+    "initVar": "oc",
+    "params": []
+  },
+  {
+    "file": "src/js/geometries/PlaneGeometry.js",
+    "writtenTo": "src\\js\\geometries\\PlaneGeometry.js",
+    "exportVars": [
+      "rC"
+    ],
+    "initVar": "SR",
+    "params": []
+  },
+  {
+    "file": "src/js/Utils.js",
+    "writtenTo": "src\\js\\Utils.js",
+    "exportVars": [
+      "kf",
+      "oJ",
+      "ym",
+      "pJ",
+      "mp",
+      "qJ",
+      "Gu",
+      "aE"
+    ],
+    "initVar": "Md",
+    "params": []
+  },
+  {
+    "file": "src/js/BVHReader.js",
+    "writtenTo": "src\\js\\BVHReader.js",
+    "exportVars": [
+      "ij",
+      "nh",
+      "bE",
+      "ln",
+      "ul",
+      "cE",
+      "hx"
+    ],
+    "initVar": "F8",
+    "params": []
+  },
+  {
+    "file": "src/js/BVHPlayer.js",
+    "writtenTo": "src\\js\\BVHPlayer.js",
+    "exportVars": [
+      "Wk"
+    ],
+    "initVar": "dE",
+    "params": []
+  },
+  {
+    "file": "src/config/messages.js",
+    "writtenTo": "src\\config\\messages.js",
+    "exportVars": [
+      "xd",
+      "TR",
+      "UR",
+      "VR"
+    ],
+    "initVar": "G8",
+    "params": []
+  },
+  {
+    "file": "src/settings.js",
+    "writtenTo": "src\\settings.js",
+    "exportVars": [
+      "Cd",
+      "Jc"
+    ],
+    "initVar": "xf",
+    "params": []
+  },
+  {
+    "file": "src/vendor/thenothing.mjs",
+    "writtenTo": "src\\vendor\\thenothing.mjs",
+    "exportVars": [
+      "Iu",
+      "ix",
+      "zA",
+      "AA",
+      "zJ",
+      "Oj",
+      "Pj"
+    ],
+    "initVar": "jk",
+    "params": []
+  },
+  {
+    "file": "node_modules/@tweenjs/tween.js/dist/tween.esm.js",
+    "writtenTo": "node_modules\\@tweenjs\\tween.js\\dist\\tween.esm.js",
+    "exportVars": [
+      "np",
+      "H8",
+      "vl",
+      "eE",
+      "mn",
+      "jx",
+      "fE",
+      "WR",
+      "YR",
+      "Di",
+      "ZR",
+      "$R",
+      "aS",
+      "bS",
+      "cS",
+      "I8",
+      "Bd"
+    ],
+    "initVar": "wl",
+    "params": []
+  },
+  {
+    "file": "../optimesh/src/BufferArrayManager.js",
+    "writtenTo": "..\\optimesh\\src\\BufferArrayManager.js",
+    "exportVars": [
+      "CJ",
+      "BJ"
+    ],
+    "initVar": "J8",
+    "params": []
+  },
+  {
+    "file": "../optimesh/src/Worker/simplify.worker.js",
+    "writtenTo": "..\\optimesh\\src\\Worker\\simplify.worker.js",
+    "exportVars": [
+      "EJ"
+    ],
+    "initVar": "K8",
+    "params": []
+  },
+  {
+    "file": "../optimesh/src/Utils.js",
+    "writtenTo": "..\\optimesh\\src\\Utils.js",
+    "exportVars": [
+      "IJ"
+    ],
+    "initVar": "L8",
+    "params": []
+  },
+  {
+    "file": "../dvlp-three/examples/jsm/controls/OrbitControls.js",
+    "writtenTo": "..\\dvlp-three\\examples\\jsm\\controls\\OrbitControls.js",
+    "exportVars": [
+      "ys",
+      "kx"
+    ],
+    "initVar": "M8",
+    "params": []
+  },
+  {
+    "file": "../optimesh/src/threeImport.js",
+    "writtenTo": "..\\optimesh\\src\\threeImport.js",
+    "exportVars": [],
+    "initVar": "N8",
+    "params": []
+  },
+  {
+    "file": "../optimesh/src/MeshSimplifier.js",
+    "writtenTo": "..\\optimesh\\src\\MeshSimplifier.js",
+    "exportVars": [
+      "DJ",
+      "Lu",
+      "Mu",
+      "JJ",
+      "Nu",
+      "Pu",
+      "BA",
+      "Xq",
+      "KJ",
+      "CA",
+      "Ku",
+      "$f",
+      "DA",
+      "Zq",
+      "FA",
+      "Ou",
+      "Yq"
+    ],
+    "initVar": "zs",
+    "params": []
+  },
+  {
+    "file": "src/js/Flare.js",
+    "writtenTo": "src\\js\\Flare.js",
+    "exportVars": [
+      "gE"
+    ],
+    "initVar": "O8",
+    "params": []
+  },
+  {
+    "file": "src/js/Flares.js",
+    "writtenTo": "src\\js\\Flares.js",
+    "exportVars": [
+      "GA",
+      "HA",
+      "IA",
+      "JA",
+      "kk"
+    ],
+    "initVar": "dS",
+    "params": []
+  },
+  {
+    "file": "src/js/Audio/Voice.js",
+    "writtenTo": "src\\js\\Audio\\Voice.js",
+    "exportVars": [
+      "op"
+    ],
+    "initVar": "P8",
+    "params": []
+  },
+  {
+    "file": "src/js/Audio/GranularSynthesis.js",
+    "writtenTo": "src\\js\\Audio\\GranularSynthesis.js",
+    "exportVars": [
+      "lx"
+    ],
+    "initVar": "Q8",
+    "params": []
+  },
+  {
+    "file": "src/js/modMaterialForAtlas.js",
+    "writtenTo": "src\\js\\modMaterialForAtlas.js",
+    "exportVars": [
+      "Lj",
+      "QJ",
+      "xo",
+      "Am",
+      "si",
+      "SJ",
+      "TJ",
+      "UJ",
+      "VJ",
+      "WJ"
+    ],
+    "initVar": "mx",
+    "params": []
+  },
+  {
+    "file": "src/js/Entity.js",
+    "writtenTo": "src\\js\\Entity.js",
+    "exportVars": [
+      "As"
+    ],
+    "initVar": "hE",
+    "params": []
+  },
+  {
+    "file": "src/js/ObjectApp.js",
+    "writtenTo": "src\\js\\ObjectApp.js",
+    "exportVars": [
+      "eS",
+      "He",
+      "XJ",
+      "YJ"
+    ],
+    "initVar": "Bs",
+    "params": []
+  },
+  {
+    "file": "src/flatbuffers/flatbuffers_mjs/constants.js",
+    "writtenTo": "src\\flatbuffers\\flatbuffers_mjs\\constants.js",
+    "exportVars": [
+      "nx",
+      "xl",
+      "Cs",
+      "fS"
+    ],
+    "initVar": "pp",
+    "params": []
+  },
+  {
+    "file": "src/flatbuffers/flatbuffers_mjs/utils.js",
+    "writtenTo": "src\\flatbuffers\\flatbuffers_mjs\\utils.js",
+    "exportVars": [
+      "Ds",
+      "iE"
+    ],
+    "initVar": "gS",
+    "params": []
+  },
+  {
+    "file": "src/flatbuffers/flatbuffers_mjs/encoding.js",
+    "writtenTo": "src\\flatbuffers\\flatbuffers_mjs\\encoding.js",
+    "exportVars": [
+      "jE"
+    ],
+    "initVar": "hS",
+    "params": []
+  },
+  {
+    "file": "src/flatbuffers/flatbuffers_mjs/byte-buffer.js",
+    "writtenTo": "src\\flatbuffers\\flatbuffers_mjs\\byte-buffer.js",
+    "exportVars": [
+      "Vo"
+    ],
+    "initVar": "kE",
+    "params": []
+  },
+  {
+    "file": "src/flatbuffers/flatbuffers_mjs/builder.js",
+    "writtenTo": "src\\flatbuffers\\flatbuffers_mjs\\builder.js",
+    "exportVars": [
+      "Su"
+    ],
+    "initVar": "iS",
+    "params": []
+  },
+  {
+    "file": "src/flatbuffers/flatbuffers_mjs/flatbuffers.js",
+    "writtenTo": "src\\flatbuffers\\flatbuffers_mjs\\flatbuffers.js",
+    "exportVars": [],
+    "initVar": "ox",
+    "params": []
+  },
+  {
+    "file": "src/flatbuffers/flatmessage/flatmessage/vec3.js",
+    "writtenTo": "src\\flatbuffers\\flatmessage\\flatmessage\\vec3.js",
+    "exportVars": [
+      "yo"
+    ],
+    "initVar": "lE",
+    "params": []
+  },
+  {
+    "file": "src/flatbuffers/flatmessage/flatmessage/vec4.js",
+    "writtenTo": "src\\flatbuffers\\flatmessage\\flatmessage\\vec4.js",
+    "exportVars": [
+      "PA"
+    ],
+    "initVar": "jS",
+    "params": []
+  },
+  {
+    "file": "src/flatbuffers/flatmessage/flatmessage/item.js",
+    "writtenTo": "src\\flatbuffers\\flatmessage\\flatmessage\\item.js",
+    "exportVars": [
+      "Rg"
+    ],
+    "initVar": "kS",
+    "params": []
+  },
+  {
+    "file": "src/flatbuffers/flatmessage/flatmessage/raycaster.js",
+    "writtenTo": "src\\flatbuffers\\flatmessage\\flatmessage\\raycaster.js",
+    "exportVars": [
+      "Sk"
+    ],
+    "initVar": "mE",
+    "params": []
+  },
+  {
+    "file": "src/flatbuffers/flatmessage/flatmessage/raycast-collection.js",
+    "writtenTo": "src\\flatbuffers\\flatmessage\\flatmessage\\raycast-collection.js",
+    "exportVars": [
+      "Tk"
+    ],
+    "initVar": "R8",
+    "params": []
+  },
+  {
+    "file": "src/flatbuffers/flatmessage/flatmessage/raycast-items.js",
+    "writtenTo": "src\\flatbuffers\\flatmessage\\flatmessage\\raycast-items.js",
+    "exportVars": [
+      "Mj"
+    ],
+    "initVar": "S8",
+    "params": []
+  },
+  {
+    "file": "src/flatbuffers/flatmessage/flatmessage.js",
+    "writtenTo": "src\\flatbuffers\\flatmessage\\flatmessage.js",
+    "exportVars": [],
+    "initVar": "T8",
+    "params": []
+  },
+  {
+    "file": "src/flatbuffers/index.js",
+    "writtenTo": "src\\flatbuffers\\index.js",
+    "exportVars": [],
+    "initVar": "lS",
+    "params": []
+  },
+  {
+    "file": "src/js/CollisionController.js",
+    "writtenTo": "src\\js\\CollisionController.js",
+    "exportVars": [
+      "QA",
+      "mS",
+      "Bm"
+    ],
+    "initVar": "qp",
+    "params": []
+  },
+  {
+    "file": "src/js/Vehicle.js",
+    "writtenTo": "src\\js\\Vehicle.js",
+    "exportVars": [
+      "Jh",
+      "nE",
+      "nS",
+      "oE"
+    ],
+    "initVar": "U8",
+    "params": []
+  },
+  {
+    "file": "src/js/Effect/shaders/glowVertex.glsl",
+    "writtenTo": "src\\js\\Effect\\shaders\\glowVertex.glsl",
+    "exportVars": [
+      "pE"
+    ],
+    "initVar": "oS",
+    "params": []
+  },
+  {
+    "file": "src/js/Effect/shaders/glowFragment.glsl",
+    "writtenTo": "src\\js\\Effect\\shaders\\glowFragment.glsl",
+    "exportVars": [
+      "qE"
+    ],
+    "initVar": "pS",
+    "params": []
+  },
+  {
+    "file": "src/js/Pool.js",
+    "writtenTo": "src\\js\\Pool.js",
+    "exportVars": [
+      "TA"
+    ],
+    "initVar": "qS",
+    "params": []
+  },
+  {
+    "file": "src/js/Effect.js",
+    "writtenTo": "src\\js\\Effect.js",
+    "exportVars": [
+      "nn"
+    ],
+    "initVar": "rE",
+    "params": []
+  },
+  {
+    "file": "src/vendor/InstancedMeshPatch/index.js",
+    "writtenTo": "src\\vendor\\InstancedMeshPatch\\index.js",
+    "exportVars": [
+      "rS",
+      "sS",
+      "tS",
+      "uS",
+      "vS",
+      "wS"
+    ],
+    "initVar": "a9",
+    "params": []
+  },
+  {
+    "file": "src/js/DebugInfo.js",
+    "writtenTo": "src\\js\\DebugInfo.js",
+    "exportVars": [
+      "Sg"
+    ],
+    "initVar": "sE",
+    "params": []
+  },
+  {
+    "file": "src/vendor/InstancedMesh.js",
+    "writtenTo": "src\\vendor\\InstancedMesh.js",
+    "exportVars": [
+      "br",
+      "RA",
+      "SA",
+      "qx",
+      "xS",
+      "yS",
+      "dK",
+      "lk",
+      "oh",
+      "ph",
+      "Ei"
+    ],
+    "initVar": "yl",
+    "params": []
+  },
+  {
+    "file": "src/js/Effect/SmokeInstanced.js",
+    "writtenTo": "src\\js\\Effect\\SmokeInstanced.js",
+    "exportVars": [
+      "Cm",
+      "eK",
+      "on",
+      "zS",
+      "Es",
+      "AS"
+    ],
+    "initVar": "tE",
+    "params": []
+  },
+  {
+    "file": "src/js/VolumetricLight.js",
+    "writtenTo": "src\\js\\VolumetricLight.js",
+    "exportVars": [],
+    "initVar": "uE",
+    "params": []
+  },
+  {
+    "file": "src/js/Vehicle/Autopilot.js",
+    "writtenTo": "src\\js\\Vehicle\\Autopilot.js",
+    "exportVars": [
+      "BS"
+    ],
+    "initVar": "b9",
+    "params": []
+  },
+  {
+    "file": "src/js/Vehicle/Car.js",
+    "writtenTo": "src\\js\\Vehicle\\Car.js",
+    "exportVars": [
+      "CS",
+      "vE",
+      "$c",
+      "wE",
+      "DS",
+      "ES",
+      "FS",
+      "GS",
+      "HS",
+      "IS",
+      "xE",
+      "yE",
+      "zE",
+      "AE",
+      "BE"
+    ],
+    "initVar": "rx",
+    "params": []
+  },
+  {
+    "file": "src/js/Indicator/shaders/checkpointShaderFragment.glsl",
+    "writtenTo": "src\\js\\Indicator\\shaders\\checkpointShaderFragment.glsl",
+    "exportVars": [
+      "CE"
+    ],
+    "initVar": "JS",
+    "params": []
+  },
+  {
+    "file": "src/js/Indicator/shaders/checkpointShaderVertex.glsl",
+    "writtenTo": "src\\js\\Indicator\\shaders\\checkpointShaderVertex.glsl",
+    "exportVars": [
+      "DE"
+    ],
+    "initVar": "KS",
+    "params": []
+  },
+  {
+    "file": "src/js/Indicator.js",
+    "writtenTo": "src\\js\\Indicator.js",
+    "exportVars": [
+      "sx"
+    ],
+    "initVar": "EE",
+    "params": []
+  },
+  {
+    "file": "src/js/Indicator/Checkpoint.js",
+    "writtenTo": "src\\js\\Indicator\\Checkpoint.js",
+    "exportVars": [
+      "LS"
+    ],
+    "initVar": "c9",
+    "params": []
+  },
+  {
+    "file": "src/js/Indicator/RaceCheckpoint.js",
+    "writtenTo": "src\\js\\Indicator\\RaceCheckpoint.js",
+    "exportVars": [
+      "MS"
+    ],
+    "initVar": "d9",
+    "params": []
+  },
+  {
+    "file": "src/js/Indicator/shaders/pickupShaderFragment.glsl",
+    "writtenTo": "src\\js\\Indicator\\shaders\\pickupShaderFragment.glsl",
+    "exportVars": [
+      "NS"
+    ],
+    "initVar": "e9",
+    "params": []
+  },
+  {
+    "file": "src/js/Indicator/shaders/pickupShaderVertex.glsl",
+    "writtenTo": "src\\js\\Indicator\\shaders\\pickupShaderVertex.glsl",
+    "exportVars": [
+      "OS"
+    ],
+    "initVar": "f9",
+    "params": []
+  },
+  {
+    "file": "src/js/Indicator/Pickup.js",
+    "writtenTo": "src\\js\\Indicator\\Pickup.js",
+    "exportVars": [
+      "PS",
+      "Fs",
+      "QS"
+    ],
+    "initVar": "g9",
+    "params": []
+  },
+  {
+    "file": "src/js/Inventory/Weapon/UZI.js",
+    "writtenTo": "src\\js\\Inventory\\Weapon\\UZI.js",
+    "exportVars": [
+      "ux"
+    ],
+    "initVar": "fK",
+    "params": []
+  },
+  {
+    "file": "src/js/Inventory/Item.js",
+    "writtenTo": "src\\js\\Inventory\\Item.js",
+    "exportVars": [
+      "qh"
+    ],
+    "initVar": "RS",
+    "params": []
+  },
+  {
+    "file": "src/js/Components/evehicle.js",
+    "writtenTo": "src\\js\\Components\\evehicle.js",
+    "exportVars": [
+      "vx"
+    ],
+    "initVar": "h9",
+    "params": []
+  },
+  {
+    "file": "src/js/Components/flying.js",
+    "writtenTo": "src\\js\\Components\\flying.js",
+    "exportVars": [
+      "SS"
+    ],
+    "initVar": "i9",
+    "params": []
+  },
+  {
+    "file": "src/js/Components/hp.js",
+    "writtenTo": "src\\js\\Components\\hp.js",
+    "exportVars": [
+      "TS"
+    ],
+    "initVar": "j9",
+    "params": []
+  },
+  {
+    "file": "src/js/Components/mesh3d.js",
+    "writtenTo": "src\\js\\Components\\mesh3d.js",
+    "exportVars": [
+      "rp"
+    ],
+    "initVar": "k9",
+    "params": []
+  },
+  {
+    "file": "src/js/Components/orientation.js",
+    "writtenTo": "src\\js\\Components\\orientation.js",
+    "exportVars": [
+      "FE"
+    ],
+    "initVar": "l9",
+    "params": []
+  },
+  {
+    "file": "src/js/Components/pedestrians.js",
+    "writtenTo": "src\\js\\Components\\pedestrians.js",
+    "exportVars": [
+      "US"
+    ],
+    "initVar": "m9",
+    "params": []
+  },
+  {
+    "file": "src/js/Components/physicalObjectWeapon.js",
+    "writtenTo": "src\\js\\Components\\physicalObjectWeapon.js",
+    "exportVars": [
+      "wx"
+    ],
+    "initVar": "n9",
+    "params": []
+  },
+  {
+    "file": "src/js/Components/playerControlled.js",
+    "writtenTo": "src\\js\\Components\\playerControlled.js",
+    "exportVars": [
+      "xx"
+    ],
+    "initVar": "o9",
+    "params": []
+  },
+  {
+    "file": "src/js/Components/renderable.js",
+    "writtenTo": "src\\js\\Components\\renderable.js",
+    "exportVars": [
+      "GE"
+    ],
+    "initVar": "p9",
+    "params": []
+  },
+  {
+    "file": "src/js/Components/forceRenderable.js",
+    "writtenTo": "src\\js\\Components\\forceRenderable.js",
+    "exportVars": [
+      "HE"
+    ],
+    "initVar": "q9",
+    "params": []
+  },
+  {
+    "file": "src/js/Components/index.js",
+    "writtenTo": "src\\js\\Components\\index.js",
+    "exportVars": [],
+    "initVar": "mk",
+    "params": []
+  },
+  {
+    "file": "src/js/Inventory/Item/Bag.js",
+    "writtenTo": "src\\js\\Inventory\\Item\\Bag.js",
+    "exportVars": [
+      "sp"
+    ],
+    "initVar": "OY",
+    "params": []
+  },
+  {
+    "file": "src/js/UtilsClasses.js",
+    "writtenTo": "src\\js\\UtilsClasses.js",
+    "exportVars": [
+      "Hs"
+    ],
+    "initVar": "VS",
+    "params": []
+  },
+  {
+    "file": "src/js/Inventory.js",
+    "writtenTo": "src\\js\\Inventory.js",
+    "exportVars": [
+      "nk"
+    ],
+    "initVar": "r9",
+    "params": []
+  },
+  {
+    "file": "src/js/Object/Ragdoll.js",
+    "writtenTo": "src\\js\\Object\\Ragdoll.js",
+    "exportVars": [
+      "Yg",
+      "WS",
+      "XS"
+    ],
+    "initVar": "s9",
+    "params": []
+  },
+  {
+    "file": "src/js/ArmIK.js",
+    "writtenTo": "src\\js\\ArmIK.js",
+    "exportVars": [
+      "yx",
+      "ok",
+      "Fi",
+      "tp",
+      "Is",
+      "vp",
+      "zx",
+      "Ax",
+      "Js",
+      "wp"
+    ],
+    "initVar": "t9",
+    "params": []
+  },
+  {
+    "file": "src/js/Modstack/utils.js",
+    "writtenTo": "src\\js\\Modstack\\utils.js",
+    "exportVars": [],
+    "initVar": "Sf",
+    "params": []
+  },
+  {
+    "file": "src/js/Object/Actor.js",
+    "writtenTo": "src\\js\\Object\\Actor.js",
+    "exportVars": [
+      "YS",
+      "Te",
+      "IE",
+      "Wh",
+      "JE",
+      "bd",
+      "zl",
+      "pk",
+      "Ks",
+      "KE",
+      "ZS",
+      "LE",
+      "ME",
+      "NE",
+      "Ls",
+      "yp",
+      "OE",
+      "pn",
+      "jj",
+      "qn",
+      "zp",
+      "Al",
+      "Bl",
+      "Cl",
+      "Dl",
+      "El",
+      "Fl",
+      "$S",
+      "aT",
+      "Ap",
+      "Gl",
+      "qK"
+    ],
+    "initVar": "PE",
+    "params": []
+  },
+  {
+    "file": "src/js/Inventory/Weapon.js",
+    "writtenTo": "src\\js\\Inventory\\Weapon.js",
+    "exportVars": [
+      "bT",
+      "cT",
+      "rd",
+      "ZA",
+      "rK",
+      "fr",
+      "dT",
+      "eT"
+    ],
+    "initVar": "Gs",
+    "params": []
+  },
+  {
+    "file": "src/wasm/road-builder/pkg/road_builder_bg.js",
+    "writtenTo": "src\\wasm\\road-builder\\pkg\\road_builder_bg.js",
+    "exportVars": [
+      "Em",
+      "gr",
+      "hr",
+      "tK",
+      "Yu",
+      "zo",
+      "Dm",
+      "uf"
+    ],
+    "initVar": "Z0",
+    "params": []
+  },
+  {
+    "file": "src/modules/worldmap/leaflet/leaflet.esm.min.js",
+    "writtenTo": "src\\modules\\worldmap\\leaflet\\leaflet.esm.min.js",
+    "exportVars": [
+      "If",
+      "fT",
+      "gT",
+      "hT",
+      "iT",
+      "jT",
+      "kT",
+      "lT",
+      "bB",
+      "mT",
+      "nT",
+      "Rs",
+      "oT",
+      "pT",
+      "qT",
+      "WE",
+      "rT",
+      "sT",
+      "tT",
+      "Fx",
+      "uT",
+      "XE",
+      "YE",
+      "vT",
+      "wT",
+      "xT",
+      "yT",
+      "ZE",
+      "zT",
+      "AT",
+      "BT",
+      "CT",
+      "DT",
+      "ET",
+      "FT",
+      "GT",
+      "HT",
+      "IT",
+      "JT",
+      "KT",
+      "LT",
+      "MT",
+      "NT",
+      "OT",
+      "PT",
+      "QT",
+      "RT",
+      "ST",
+      "TT",
+      "UT",
+      "VT",
+      "WT",
+      "XT",
+      "YT",
+      "ZT",
+      "$T",
+      "aU",
+      "bU",
+      "cU",
+      "dU",
+      "eU",
+      "fU",
+      "gU",
+      "hU",
+      "iU",
+      "jU",
+      "kU",
+      "lU",
+      "mU",
+      "nU",
+      "oU",
+      "pU",
+      "qU",
+      "rU",
+      "sU",
+      "tU",
+      "uU",
+      "vU",
+      "wU",
+      "xU"
+    ],
+    "initVar": "aF",
+    "params": []
+  },
+  {
+    "file": "src/modules/worldmap/leaflet/leaflet-rotate.js",
+    "writtenTo": "src\\modules\\worldmap\\leaflet\\leaflet-rotate.js",
+    "exportVars": [],
+    "initVar": "B9",
+    "params": []
+  },
+  {
+    "file": "src/modules/worldmap/leaflet/leaflet-geosearch.js",
+    "writtenTo": "src\\modules\\worldmap\\leaflet\\leaflet-geosearch.js",
+    "exportVars": [
+      "Ts",
+      "Ix",
+      "FU",
+      "GU",
+      "HU",
+      "Jx",
+      "aB",
+      "uK",
+      "IU",
+      "JU",
+      "zK"
+    ],
+    "initVar": "C9",
+    "params": []
+  },
+  {
+    "file": "src/modules/worldmap/geoHelpers.js",
+    "writtenTo": "src\\modules\\worldmap\\geoHelpers.js",
+    "exportVars": [
+      "ag"
+    ],
+    "initVar": "D9",
+    "params": []
+  },
+  {
+    "file": "src/modules/worldmap/dom.js",
+    "writtenTo": "src\\modules\\worldmap\\dom.js",
+    "exportVars": [],
+    "initVar": "E9",
+    "params": []
+  },
+  {
+    "file": "src/modules/worldmap/raceRoute.js",
+    "writtenTo": "src\\modules\\worldmap\\raceRoute.js",
+    "exportVars": [
+      "jr",
+      "kr",
+      "fB"
+    ],
+    "initVar": "F9",
+    "params": []
+  },
+  {
+    "file": "src/js/Front/raceShareServerModal.js",
+    "writtenTo": "src\\js\\Front\\raceShareServerModal.js",
+    "exportVars": [],
+    "initVar": "KU",
+    "params": []
+  },
+  {
+    "file": "src/modules/worldmap/mapviewlite.js",
+    "writtenTo": "src\\modules\\worldmap\\mapviewlite.js",
+    "exportVars": [
+      "gB",
+      "G9",
+      "LU"
+    ],
+    "initVar": "MU",
+    "params": []
+  }
+]

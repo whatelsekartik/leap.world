@@ -1,0 +1,1 @@
+AP = "\nvec3 mvPosition = transformed;\n\n\ngl_Position = modelViewProjMatrix * vec4( transformed, 1.0 );\n\n\nmvPosition = modelViewMatrix3 * mvPosition + modelViewOffset;\n\n\n"

@@ -1,0 +1,1 @@
+OO = "\n#ifdef USE_FOG\n\n\n\n\n\n\n\tgl_FragColor.rgb = gl_FragColor.rgb * oneMinusFogFactor + fogColorPremixed;\n\n#endif\n"

@@ -1,0 +1,1 @@
+SP = "\n\n\n\nmat3 normalMatrix = objectMatrices[ 1 ];\n\n\n"

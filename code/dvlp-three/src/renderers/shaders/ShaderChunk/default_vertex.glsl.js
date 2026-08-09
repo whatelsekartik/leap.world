@@ -1,0 +1,1 @@
+EG = "\nvoid main() {\n\tgl_Position = modelViewProjMatrix * vec4( position, 1.0 );\n}\n"

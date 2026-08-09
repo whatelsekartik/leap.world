@@ -1,0 +1,21 @@
+{
+  "directServer": "",
+  "gameName": "Hop.Earth - Play the World!",
+  "titleBar": "Hop.Earth - Play the World!",
+  "showChat": true,
+  "showHelpButton": false,
+  "showPointerLockButton": true,
+  "showHealthbars": false,
+  "showAmmo": false,
+  "showLevel": false,
+  "noGunsMode": true,
+  "messageContent": {
+    "hiName": "Welcome $name!"
+  },
+  "messageSets": {
+    "desktopTutorialMessages": ["hiName"],
+    "touchTutorialMessages": ["hiName"],
+    "touchTutorialMessagesFS": ["hiName"]
+  } 
+}
+

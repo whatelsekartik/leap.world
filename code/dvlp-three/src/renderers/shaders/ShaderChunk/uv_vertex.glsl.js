@@ -1,0 +1,1 @@
+VP = "\n\n#include <unpack_matrix>\n\n#ifdef USE_UV\n\n\tvUv = ( uvTransform * vec3( uv, 1 ) ).xy;\n\n#endif\n"
