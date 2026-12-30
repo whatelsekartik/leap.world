@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Driving sandbox (M0/M1)</title>
+    <style>
+      html, body { margin: 0; height: 100%; overflow: hidden; background: #0b1020; font-family: system-ui, sans-serif; }
+      #hud {
+        position: fixed; top: 12px; left: 12px; color: #d7e3ff; background: rgba(0,0,0,0.5);
+        padding: 10px 12px; border-radius: 6px; font: 13px/1.5 ui-monospace, monospace; white-space: pre; pointer-events: none;
+      }
+      #status { position: fixed; bottom: 12px; left: 12px; color: #ffd27a; font: 13px ui-monospace, monospace; }
+    </style>
+  </head>
+  <body>
+    <div id="hud">starting…</div>
+    <div id="status"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
