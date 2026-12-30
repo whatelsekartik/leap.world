@@ -1,0 +1,31 @@
+{
+  "name": "driving-sandbox",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Clean-room driving sandbox: floating origin, Rapier raycast vehicle in a worker, DEM + road streaming (M0-M3), binary networking (M6).",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run",
+    "relay": "tsx server/relay.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.21.0",
+    "@mapbox/vector-tile": "^3.0.0",
+    "pbf": "^5.2.1",
+    "pmtiles": "^4.5.0",
+    "three": "^0.188.0",
+    "ws": "^8.23.4"
+  },
+  "devDependencies": {
+    "@types/pbf": "^3.0.5",
+    "@types/three": "^0.188.0",
+    "@types/ws": "^8.18.2",
+    "tsx": "^4.23.18",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8",
+    "vitest": "^3.2.7"
+  }
+}
