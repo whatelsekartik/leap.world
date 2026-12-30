@@ -25,3 +25,12 @@ export function decodeRgbaToHeights(rgba: Uint8Array | Uint8ClampedArray, encodi
   }
   return out;
 }
+
+/**
+ * Inverse of decodeTerrarium, quantised to 1/256 m (the format's own resolution).
+ * Returns [R, G, B] bytes.
+ */
+export function encodeTerrarium(h: number): [number, number, number] {
+  const t = Math.min(Math.max(Math.round((h + 32768) * 256), 0), 0xffffff);
+  return [Math.floor(t / 65536), Math.floor(t / 256) % 256, t % 256];
+}

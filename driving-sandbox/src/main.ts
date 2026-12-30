@@ -2,23 +2,39 @@ import * as THREE from 'three';
 import { PhysicsClient, type VehicleSnapshot } from './physics/PhysicsClient';
 import type { DriveInput } from './physics/vehicleSim';
 import { FloatingOrigin } from './core/floatingOrigin';
-import { lonLatToMerc } from './terrain/webMercator';
-import { makeSyntheticPatch } from './app/terrainPatch';
-import { makeTerrainMesh } from './app/terrainMesh';
+import { lonLatToMerc, mercToTileFloat, mercToWorld } from './terrain/webMercator';
+import { ChunkStreamer } from './terrain/ChunkStreamer';
+import { HttpTileSource, SyntheticTileSource, decodePngBrowser, type TileSource } from './terrain/tileSource';
+import { chunkKey } from './terrain/TerrainChunkBuilder';
+import { heightAtChunkLocal } from './terrain/grid';
+import type { TerrainEncoding } from './terrain/decode';
+import { MeshChunkRenderer } from './app/chunkRenderer';
 import { makeCarMesh } from './app/vehicleMesh';
 
 const CAR_ID = 1;
-const PATCH_ID = 1;
+const ZOOM = 14; // ~2.45 km chunks at the equator
+const VERTICES = 65; // ~38 m between vertices
+
+function makeSource(): TileSource {
+  const url = import.meta.env.VITE_TERRAIN_URL;
+  if (url) {
+    const encoding = (import.meta.env.VITE_TERRAIN_ENCODING ?? 'terrarium') as TerrainEncoding;
+    return new HttpTileSource(url, encoding, decodePngBrowser);
+  }
+  return new SyntheticTileSource(256);
+}
+
 const hud = document.getElementById('hud')!;
 const status = document.getElementById('status')!;
 const setStatus = (s: string) => (status.textContent = s);
 
 async function main() {
-  // Start the origin at a Pune Mercator point: world coordinates are ~1e7 m, so the
-  // float64 bookkeeping is exercised for real.
+  const source = makeSource();
+  // Start at a Pune Mercator point, so world coordinates are ~1e7 m and the float64 bookkeeping is exercised.
   const m = lonLatToMerc(73.8567, 18.5204);
-  const origin = new FloatingOrigin(200); // rebase when the car is 200 m from the origin
-  origin.shiftBy({ x: m.x, y: 0, z: m.y });
+  const startWorld = mercToWorld(m, 0);
+  const origin = new FloatingOrigin(200); // rebase once the car is 200 m from the origin
+  origin.shiftBy(startWorld);
 
   // ---- renderer ---------------------------------------------------------
   const renderer = new THREE.WebGLRenderer({ antialias: true });
@@ -31,34 +47,38 @@ async function main() {
   const sun = new THREE.DirectionalLight(0xffffff, 1.6);
   sun.position.set(80, 120, 40);
   scene.add(sun);
-  const camera = new THREE.PerspectiveCamera(60, innerWidth / innerHeight, 0.1, 2000);
-  scene.add(new THREE.GridHelper(256, 32, 0x44557a, 0x2a3450).translateY(0.02));
-
-  // Terrain: built once, positioned each frame relative to the origin.
-  const patch = makeSyntheticPatch({ x: origin.origin.x, y: 0, z: origin.origin.z });
-  const terrain = makeTerrainMesh(patch);
-  scene.add(terrain);
+  const camera = new THREE.PerspectiveCamera(60, innerWidth / innerHeight, 0.5, 6000);
+  const terrainMaterial = new THREE.MeshStandardMaterial({ color: 0x5b7f4a, roughness: 0.95 });
   const car = makeCarMesh();
   scene.add(car);
 
-  // ---- physics ----------------------------------------------------------
+  // ---- physics + streaming ---------------------------------------------
   const physics = new PhysicsClient();
   physics.onError((msg) => setStatus(`physics error: ${msg}`));
   setStatus('waiting for physics worker…');
   await physics.ready(); // RAPIER.init() must finish before any world command
   physics.init(9.81, 1 / 60);
-  // Heightfield patch in physics-local coordinates (center = patch centre - origin).
-  const patchLocal = origin.toLocal(patch.centerWorld);
-  physics.send({
-    type: 'addHeightfield',
-    id: PATCH_ID,
-    rows: patch.n,
-    cols: patch.n,
-    heights: patch.heights,
-    center: { x: patchLocal.x, y: 0, z: patchLocal.z },
-    size: { x: patch.size, z: patch.size },
+
+  const streamer = new ChunkStreamer(origin, source, physics, new MeshChunkRenderer(scene, terrainMaterial), {
+    z: ZOOM,
+    vertices: VERTICES,
+    encoding: source.encoding,
+    loadRadius: 2,
+    hysteresis: 1,
+    lookaheadSeconds: 4,
+    tileCacheSize: 512,
+    retryMs: 2000,
   });
-  physics.spawnVehicle(CAR_ID, { x: 0, y: 2, z: 0 }, 0);
+  setStatus('loading terrain…');
+  streamer.update(startWorld);
+  await streamer.flush();
+
+  // Spawn just above the ground under the start point, once its chunk is in physics.
+  const f = mercToTileFloat(ZOOM, m);
+  const startChunk = streamer.chunkAt(chunkKey(ZOOM, Math.floor(f.x), Math.floor(f.y)));
+  if (!startChunk) throw new Error(`start terrain chunk failed to load: ${streamer.lastError ?? 'unknown'}`);
+  const ground = heightAtChunkLocal(startChunk, startWorld.x - startChunk.centerWorld.x, startWorld.z - startChunk.centerWorld.z);
+  physics.spawnVehicle(CAR_ID, { x: 0, y: ground + 2 - origin.origin.y, z: 0 }, 0);
   setStatus('');
 
   // ---- input ------------------------------------------------------------
@@ -73,7 +93,6 @@ async function main() {
     handbrake: keys.has('Space'),
   });
 
-  // ---- snapshot state ---------------------------------------------------
   let snap: VehicleSnapshot | undefined;
   let lastRebaseAt = 0;
   physics.subscribe((snaps) => {
@@ -93,22 +112,20 @@ async function main() {
     physics.sendInput(CAR_ID, ++seq, readInput());
 
     if (snap) {
-      // Bring the snapshot up to the current origin version before using it.
-      const local = origin.localAt(snap.position, snap.originVersion);
-      // Threshold rebase: move the origin onto the car, then forward the same delta to the worker.
-      const shift = origin.maybeRebase(local);
+      // Bring the snapshot to the current origin version before using it.
+      const local0 = origin.localAt(snap.position, snap.originVersion);
+      const shift = origin.maybeRebase(local0);
       if (shift) {
-        physics.rebase(shift.version, shift.delta);
+        streamer.applyOriginShift(shift); // physics + every chunk mesh
         lastRebaseAt = now;
       }
       const cur = origin.localAt(snap.position, snap.originVersion);
+      const world = origin.toWorld(cur);
+      streamer.update(world, snap.velocity);
+
       car.position.set(cur.x, cur.y, cur.z);
       quat.set(snap.rotation.x, snap.rotation.y, snap.rotation.z, snap.rotation.w);
       car.quaternion.copy(quat);
-
-      // Terrain sits at patch centre minus origin.
-      const tl = origin.toLocal(patch.centerWorld);
-      terrain.position.set(tl.x, tl.y, tl.z);
 
       // Chase camera behind the car.
       fwd.set(0, 0, 1).applyQuaternion(quat);
@@ -116,13 +133,14 @@ async function main() {
       camera.position.copy(camTarget).addScaledVector(fwd, -9).add(new THREE.Vector3(0, 3.5, 0));
       camera.lookAt(camTarget.x, camTarget.y + 1, camTarget.z);
 
-      const world = origin.toWorld(cur);
       hud.textContent =
         `originVersion  ${origin.version}\n` +
         `world (f64)    ${world.x.toFixed(3)}, ${world.y.toFixed(2)}, ${world.z.toFixed(3)}\n` +
         `local (f32)    ${Math.fround(cur.x).toFixed(3)}, ${Math.fround(cur.y).toFixed(2)}, ${Math.fround(cur.z).toFixed(3)}\n` +
         `speed          ${snap.forwardSpeed.toFixed(2)} m/s  (${(snap.forwardSpeed * 3.6).toFixed(1)} km/h)\n` +
         `grounded       ${snap.grounded}\n` +
+        `terrain        ${streamer.loadedCount()} chunks loaded, ${streamer.pendingCount()} pending\n` +
+        `tiles          ${source instanceof SyntheticTileSource ? 'synthetic' : 'http'}, z${ZOOM}, ${VERTICES}² vertices\n` +
         `snapshots      ${physics.snapshotCount}   fps ${fps}\n` +
         `last rebase    ${lastRebaseAt ? `${Math.round(now - lastRebaseAt)} ms ago` : 'none yet'}\n` +
         `keys: WASD/arrows, space = handbrake`;

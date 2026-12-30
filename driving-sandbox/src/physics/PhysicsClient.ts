@@ -1,6 +1,7 @@
 import type { DriveInput } from './vehicleSim';
 import type { VehicleTuning } from './vehicleTuning';
 import { SNAPSHOT_STRIDE, type PhysicsCommand, type PhysicsEvent, type Vec3 } from './protocol';
+import type { HeightfieldPayload } from '../terrain/TerrainChunkBuilder';
 
 export interface VehicleSnapshot {
   id: number;
@@ -74,6 +75,18 @@ export class PhysicsClient {
 
   sendInput(id: number, seq: number, input: DriveInput): void {
     this.send({ type: 'input', id, seq, input });
+  }
+
+  /** Adds a heightfield. Takes ownership of `p.heights` (transferred, not copied). */
+  addHeightfield(p: HeightfieldPayload): void {
+    this.send(
+      { type: 'addHeightfield', id: p.id, rows: p.rows, cols: p.cols, heights: p.heights, center: p.center, size: p.size },
+      [p.heights.buffer],
+    );
+  }
+
+  removeHeightfield(id: number): void {
+    this.send({ type: 'removeHeightfield', id });
   }
 
   /** Forward a floating-origin shift. `delta` must equal the shift applied to the origin. */

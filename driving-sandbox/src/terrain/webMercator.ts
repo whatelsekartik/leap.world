@@ -1,3 +1,5 @@
+import type { Vec3 } from '../core/vec';
+
 /**
  * Spherical Web Mercator (EPSG:3857) helpers, float64 throughout.
  * Tile (z, x, y) uses the XYZ scheme: y = 0 at the north edge.
@@ -53,4 +55,17 @@ export function mercToTileFloat(z: number, m: Merc): { x: number; y: number } {
 export function wrapTileX(x: number, z: number): number {
   const n = 2 ** z;
   return ((x % n) + n) % n;
+}
+
+/**
+ * World-space convention used by the whole sandbox (Three.js is y-up):
+ *   world.x = Mercator x (east), world.z = -Mercator y (north is -z), world.y = height.
+ * So the car's forward (+z) points south, and a chunk's row 0 is its northern edge.
+ */
+export function mercToWorld(m: Merc, height = 0): Vec3 {
+  return { x: m.x, y: height, z: -m.y };
+}
+
+export function worldToMerc(p: Vec3): Merc {
+  return { x: p.x, y: -p.z };
 }

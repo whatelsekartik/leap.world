@@ -3,6 +3,7 @@ import RAPIER from '@dimforge/rapier3d-compat';
 import { VehicleSim, stepWorld, type DriveInput } from './vehicleSim';
 import { DEFAULT_TUNING, type VehicleTuning } from './vehicleTuning';
 import { SNAPSHOT_STRIDE, type PhysicsCommand, type PhysicsEvent } from './protocol';
+import { rowMajorToColumnMajor } from './heightfield';
 
 /**
  * Physics Web Worker. Owns the Rapier world and runs a fixed-timestep loop
@@ -45,24 +46,17 @@ function handle(cmd: PhysicsCommand): void {
     }
     case 'addHeightfield': {
       const w = ensure();
-      // Input heights are row-major (row = z, col = x) with `rows` x `cols` samples.
       // Rapier wants column-major samples and the *cell* count (samples - 1).
-      const rows = cmd.rows;
-      const cols = cmd.cols;
-      const colMajor = new Float32Array(rows * cols);
-      for (let r = 0; r < rows; r++) {
-        for (let c = 0; c < cols; c++) colMajor[c * rows + r] = cmd.heights[r * cols + c];
-      }
-      // The heightfield is centred on the body's translation.
+      // No world.step() here: stepping outside the fixed loop would advance physics time.
+      const colMajor = rowMajorToColumnMajor(cmd.rows, cmd.cols, cmd.heights);
       const body = w.createRigidBody(
         RAPIER.RigidBodyDesc.fixed().setTranslation(cmd.center.x, cmd.center.y, cmd.center.z),
       );
       w.createCollider(
-        RAPIER.ColliderDesc.heightfield(rows - 1, cols - 1, colMajor, { x: cmd.size.x, y: 1, z: cmd.size.z }),
+        RAPIER.ColliderDesc.heightfield(cmd.rows - 1, cmd.cols - 1, colMajor, { x: cmd.size.x, y: 1, z: cmd.size.z }),
         body,
       );
       heightfields.set(cmd.id, body);
-      w.step();
       return;
     }
     case 'removeHeightfield': {
